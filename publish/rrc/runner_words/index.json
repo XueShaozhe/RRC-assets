@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "namespace": "rrc.runner_words",
-  "updatedAt": "2026-06-12",
+  "updatedAt": "2026-12-26",
   "defaultLanguage": "en",
   "datasets": [
     {
@@ -9,7 +9,71 @@
       "language": "en",
       "path": "publish/rrc/runner_words/runner_words_en.json",
       "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_en.json",
-      "itemCount": 7,
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_zh-Hans",
+      "language": "zh-Hans",
+      "path": "publish/rrc/runner_words/runner_words_zh-Hans.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_zh-Hans.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_ja",
+      "language": "ja",
+      "path": "publish/rrc/runner_words/runner_words_ja.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_ja.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_ko",
+      "language": "ko",
+      "path": "publish/rrc/runner_words/runner_words_ko.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_ko.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_es",
+      "language": "es",
+      "path": "publish/rrc/runner_words/runner_words_es.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_es.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_de",
+      "language": "de",
+      "path": "publish/rrc/runner_words/runner_words_de.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_de.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_fr",
+      "language": "fr",
+      "path": "publish/rrc/runner_words/runner_words_fr.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_fr.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_pt-BR",
+      "language": "pt-BR",
+      "path": "publish/rrc/runner_words/runner_words_pt-BR.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_pt-BR.json",
+      "itemCount": 30,
+      "schemaVersion": 1
+    },
+    {
+      "datasetId": "runner_words_zh-Hant",
+      "language": "zh-Hant",
+      "path": "publish/rrc/runner_words/runner_words_zh-Hant.json",
+      "rawUrl": "https://raw.githubusercontent.com/XueShaozhe/RRC-assets/main/publish/rrc/runner_words/runner_words_zh-Hant.json",
+      "itemCount": 30,
       "schemaVersion": 1
     }
   ]
