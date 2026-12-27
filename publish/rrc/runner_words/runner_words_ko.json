@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "runner_words_ko",
+  "language": "ko",
+  "updatedAt": "2026-12-26",
+  "items": [
+    {
+      "id": "runner-word-202612-01",
+      "quote": "내게 달리기는 곧 삶이다.",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "올림픽 마라톤 금메달리스트",
+      "category": "philosophy",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-02",
+      "quote": "달리고 싶다면 1마일을 달려라. 다른 삶을 경험하고 싶다면 마라톤을 뛰어라.",
+      "author": "Emil Zátopek",
+      "authorInfo": "올림픽 금메달 4개 획득",
+      "category": "philosophy",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "bupgrs.univ-saida.dz",
+        "url": "https://bupgrs.univ-saida.dz/doc_num.php?explnum_id=988#page=2"
+      }
+    },
+    {
+      "id": "runner-word-202612-03",
+      "quote": "달리면 머리가 맑아진다.",
+      "author": "Paula Radcliffe",
+      "authorInfo": "전 여자 마라톤 세계 기록 보유자",
+      "category": "philosophy",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.theguardian.com",
+        "url": "https://www.theguardian.com/sport/2005/nov/06/athletics.features"
+      }
+    },
+    {
+      "id": "runner-word-202612-04",
+      "quote": "나는 달리기 위해 태어났다. 내 인생 최고의 선물이다.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "philosophy",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-championships/world-athletics-championships-budapest-2023-7138987/news/news/jakob-ingebrigtsen-wants-to-carve-his-own-legacy-in-budapest"
+      }
+    },
+    {
+      "id": "runner-word-202612-05",
+      "quote": "글쓰기에 대해 아는 것의 대부분은 매일 달리면서 배웠다.",
+      "author": "Haruki Murakami",
+      "authorInfo": "마라톤 러너이자 소설가",
+      "category": "philosophy",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-06",
+      "quote": "우리가 해낼 수 있는 일이 정말 대단하다고 생각해요.",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "울트라마라톤 선수",
+      "category": "philosophy",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.irunfar.com",
+        "url": "https://www.irunfar.com/courtney-dauwalter-2018-western-states-100-champion-interview"
+      }
+    },
+    {
+      "id": "runner-word-202612-07",
+      "quote": "꾸준히 나와서 계속해 봐요.",
+      "author": "Des Linden",
+      "authorInfo": "보스턴 마라톤 우승자",
+      "category": "discipline",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=KgLcD7pLrvY"
+      }
+    },
+    {
+      "id": "runner-word-202612-08",
+      "quote": "지난 10년 동안 꾸준히 노력해 왔다.",
+      "author": "Meb Keflezighi",
+      "authorInfo": "보스턴 마라톤 우승자",
+      "category": "discipline",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/keflezighi-a-wiser-more-confident-runner"
+      }
+    },
+    {
+      "id": "runner-word-202612-09",
+      "quote": "이제 막 시작한 기분이다.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "discipline",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/tokyo-olympic-games-men-1500m-report"
+      }
+    },
+    {
+      "id": "runner-word-202612-10",
+      "quote": "인내심을 갖고 나만의 레이스를 펼치는 법을 배웠다.",
+      "author": "Sifan Hassan",
+      "authorInfo": "파리 올림픽 마라톤 금메달리스트",
+      "category": "discipline",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kelvin-kiptum-sifan-hassan-london-marathon"
+      }
+    },
+    {
+      "id": "runner-word-202612-11",
+      "quote": "무리하게 훈련할 필요는 없다. 제대로 훈련하는 게 중요하다.",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "discipline",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/hicham-el-guerrouj-achieving-greatness"
+      }
+    },
+    {
+      "id": "runner-word-202612-12",
+      "quote": "할 수 있는 한 오래, 매년 마라톤을 한 번씩 완주하고 싶다.",
+      "author": "Haruki Murakami",
+      "authorInfo": "마라톤 러너이자 소설가",
+      "category": "discipline",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.runnersworld.com",
+        "url": "https://www.runnersworld.com/runners-stories/a20845602/im-a-runner-haruki-murakami/"
+      }
+    },
+    {
+      "id": "runner-word-202612-13",
+      "quote": "내 레이스를 펼치고 싶어서 느낌이 이끄는 대로 달렸다.",
+      "author": "Joan Benoit Samuelson",
+      "authorInfo": "올림픽 여자 마라톤 초대 우승자",
+      "category": "limits",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles"
+      }
+    },
+    {
+      "id": "runner-word-202612-14",
+      "quote": "열네 살 때 육상 선수가 꿈이었다. 열심히 노력했고 고생도 많았지만 그만한 가치가 있었다.",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "limits",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerroujs-brussels-memories-gevaert-strong"
+      }
+    },
+    {
+      "id": "runner-word-202612-15",
+      "quote": "내게는 완전히 새로운 도전이다.",
+      "author": "Haile Gebrselassie",
+      "authorInfo": "올림픽 10,000m 2회 우승자",
+      "category": "limits",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/gebrselassie-confirms-marathon-debut-in-londo"
+      }
+    },
+    {
+      "id": "runner-word-202612-16",
+      "quote": "내 가장 큰 목표는 역사상 최고의 러너가 되는 것이다.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "limits",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7180312/news/feature/jakob-ingebrigtsen-eternal-quest"
+      }
+    },
+    {
+      "id": "runner-word-202612-17",
+      "quote": "여기 다시 와서 빠르게 달리고 싶다.",
+      "author": "Kelvin Kiptum",
+      "authorInfo": "마라톤의 전설",
+      "category": "limits",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/kelvin-kiptum-target-marathon-record-rotterdam-2024"
+      }
+    },
+    {
+      "id": "runner-word-202612-18",
+      "quote": "자신의 한계 안에서 최선을 다하는 것, 그것이 달리기의 본질이다.",
+      "author": "Haruki Murakami",
+      "authorInfo": "마라톤 러너이자 소설가",
+      "category": "limits",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-19",
+      "quote": "내가 포기하면 여성이 26마일을 달릴 수 있다고 아무도 믿지 않을 것이다.",
+      "author": "Kathrine Switzer",
+      "authorInfo": "보스턴 마라톤 여성 참가의 선구자",
+      "category": "courage",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-20",
+      "quote": "우리 민족에게 우리가 강하고 아름답다는 걸 증명하려고 달린다.",
+      "author": "Cathy Freeman",
+      "authorInfo": "올림픽 400m 금메달리스트",
+      "category": "courage",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-21",
+      "quote": "혼자 달리기는 쉽지 않다.",
+      "author": "Kibiwott Kandie",
+      "authorInfo": "전 하프마라톤 세계 기록 보유자",
+      "category": "courage",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/peres-jepchirchir-world-half-marathon-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-22",
+      "quote": "내 목표를 끝까지 밀고 나가며 더 적극적으로 달려 어디까지 할 수 있는지 보기로 했다.",
+      "author": "Brigid Kosgei",
+      "authorInfo": "전 여자 마라톤 세계 기록 보유자",
+      "category": "courage",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/eliud-kipchoge-athlete-of-year-2019"
+      }
+    },
+    {
+      "id": "runner-word-202612-23",
+      "quote": "늘 올림픽에 나가는 꿈을 품고 있었다.",
+      "author": "Peres Jepchirchir",
+      "authorInfo": "도쿄 올림픽 마라톤 금메달리스트",
+      "category": "courage",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/peres-jepchirchir"
+      }
+    },
+    {
+      "id": "runner-word-202612-24",
+      "quote": "인생 최고의 레이스를 펼칠 생각에 온몸에 힘이 넘쳤다.",
+      "author": "Eric Liddell",
+      "authorInfo": "1924년 올림픽 400m 금메달리스트",
+      "category": "courage",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/heritage/news/centenary-eric-liddell-400m-paris-1924-olympic-games"
+      }
+    },
+    {
+      "id": "runner-word-202612-25",
+      "quote": "달리기 없는 삶은 상상할 수 없다.",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "올림픽 마라톤 금메달리스트",
+      "category": "passion",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-26",
+      "quote": "그저 즐거워서였다.",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "passion",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerrouj-just-for-the-love-of-the-sport"
+      }
+    },
+    {
+      "id": "runner-word-202612-27",
+      "quote": "이 1마일을 달리는 일은 내게 언제나 특별하다.",
+      "author": "Jemma Reekie",
+      "authorInfo": "영국 중거리 육상 선수",
+      "category": "passion",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/jepchirchir-tola-great-north-run-half-marathon-2023"
+      }
+    },
+    {
+      "id": "runner-word-202612-28",
+      "quote": "마지막까지 힘차게 달리는 게 좋다.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "올림픽 중장거리 금메달리스트",
+      "category": "passion",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/hauts-france-lievin-ingebrigtsen-world-indoor-1500m-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-29",
+      "quote": "내 삶에 이런 장이 펼쳐질 줄은 몰랐다.",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "울트라마라톤 선수",
+      "category": "passion",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.likethewindmagazine.com",
+        "url": "https://www.likethewindmagazine.com/stories/do-you-think-thats-wise-ultra-runner-courtney-dauwalter-intervi/"
+      }
+    },
+    {
+      "id": "runner-word-202612-30",
+      "quote": "1999년부터 거의 25년째 달리고 있다.",
+      "author": "Kenenisa Bekele",
+      "authorInfo": "올림픽 금메달 3개 획득",
+      "category": "passion",
+      "language": "ko",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/preview/london-marathon-2024-assefa-kosgei-chepngetich-tola-bekele"
+      }
+    }
+  ]
+}
