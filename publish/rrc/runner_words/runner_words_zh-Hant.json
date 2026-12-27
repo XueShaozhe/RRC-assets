@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "runner_words_zh-Hant",
+  "language": "zh-Hant",
+  "updatedAt": "2026-12-26",
+  "items": [
+    {
+      "id": "runner-word-202612-01",
+      "quote": "對我而言，跑步就是生活。",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "奧運馬拉松冠軍",
+      "category": "philosophy",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-02",
+      "quote": "如果你想跑步，就跑一英里。如果你想體驗另一種人生，就跑一場馬拉松。",
+      "author": "Emil Zátopek",
+      "authorInfo": "四面奧運金牌得主",
+      "category": "philosophy",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "bupgrs.univ-saida.dz",
+        "url": "https://bupgrs.univ-saida.dz/doc_num.php?explnum_id=988#page=2"
+      }
+    },
+    {
+      "id": "runner-word-202612-03",
+      "quote": "跑步讓我的思緒變得清晰。",
+      "author": "Paula Radcliffe",
+      "authorInfo": "前女子馬拉松世界紀錄保持者",
+      "category": "philosophy",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.theguardian.com",
+        "url": "https://www.theguardian.com/sport/2005/nov/06/athletics.features"
+      }
+    },
+    {
+      "id": "runner-word-202612-04",
+      "quote": "我為奔跑而生，這是生命給我的最好禮物。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "philosophy",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-championships/world-athletics-championships-budapest-2023-7138987/news/news/jakob-ingebrigtsen-wants-to-carve-his-own-legacy-in-budapest"
+      }
+    },
+    {
+      "id": "runner-word-202612-05",
+      "quote": "關於寫作的大部分領悟，都來自日復一日的奔跑。",
+      "author": "Haruki Murakami",
+      "authorInfo": "馬拉松跑者、作家",
+      "category": "philosophy",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-06",
+      "quote": "我覺得，人類能做到的事真的很了不起。",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "超級馬拉松選手",
+      "category": "philosophy",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.irunfar.com",
+        "url": "https://www.irunfar.com/courtney-dauwalter-2018-western-states-100-champion-interview"
+      }
+    },
+    {
+      "id": "runner-word-202612-07",
+      "quote": "堅持出現，堅持去做。",
+      "author": "Des Linden",
+      "authorInfo": "波士頓馬拉松冠軍",
+      "category": "discipline",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=KgLcD7pLrvY"
+      }
+    },
+    {
+      "id": "runner-word-202612-08",
+      "quote": "過去十年，我一直在努力。",
+      "author": "Meb Keflezighi",
+      "authorInfo": "波士頓馬拉松冠軍",
+      "category": "discipline",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/keflezighi-a-wiser-more-confident-runner"
+      }
+    },
+    {
+      "id": "runner-word-202612-09",
+      "quote": "我覺得自己才剛剛開始。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "discipline",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/tokyo-olympic-games-men-1500m-report"
+      }
+    },
+    {
+      "id": "runner-word-202612-10",
+      "quote": "我學會了保持耐心，跑好自己的比賽。",
+      "author": "Sifan Hassan",
+      "authorInfo": "巴黎奧運馬拉松冠軍",
+      "category": "discipline",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kelvin-kiptum-sifan-hassan-london-marathon"
+      }
+    },
+    {
+      "id": "runner-word-202612-11",
+      "quote": "訓練無需過量，重要的是方法正確。",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "discipline",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/hicham-el-guerrouj-achieving-greatness"
+      }
+    },
+    {
+      "id": "runner-word-202612-12",
+      "quote": "只要身體允許，我希望每年都能完成一場馬拉松。",
+      "author": "Haruki Murakami",
+      "authorInfo": "馬拉松跑者、作家",
+      "category": "discipline",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.runnersworld.com",
+        "url": "https://www.runnersworld.com/runners-stories/a20845602/im-a-runner-haruki-murakami/"
+      }
+    },
+    {
+      "id": "runner-word-202612-13",
+      "quote": "我只想跑好自己的比賽，所以跟著感覺跑。",
+      "author": "Joan Benoit Samuelson",
+      "authorInfo": "首屆奧運女子馬拉松冠軍",
+      "category": "limits",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles"
+      }
+    },
+    {
+      "id": "runner-word-202612-14",
+      "quote": "14歲時，我夢想成為一名運動員。我為此努力，也歷經艱辛，但一切都值得。",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "limits",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerroujs-brussels-memories-gevaert-strong"
+      }
+    },
+    {
+      "id": "runner-word-202612-15",
+      "quote": "對我而言，這是一個全新的挑戰。",
+      "author": "Haile Gebrselassie",
+      "authorInfo": "兩屆奧運萬米冠軍",
+      "category": "limits",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/gebrselassie-confirms-marathon-debut-in-londo"
+      }
+    },
+    {
+      "id": "runner-word-202612-16",
+      "quote": "我的目標是成為史上最優秀的跑者。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "limits",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7180312/news/feature/jakob-ingebrigtsen-eternal-quest"
+      }
+    },
+    {
+      "id": "runner-word-202612-17",
+      "quote": "我想再來這裡，跑得更快。",
+      "author": "Kelvin Kiptum",
+      "authorInfo": "馬拉松傳奇",
+      "category": "limits",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/kelvin-kiptum-target-marathon-record-rotterdam-2024"
+      }
+    },
+    {
+      "id": "runner-word-202612-18",
+      "quote": "在自己的能力範圍內竭盡全力，這就是跑步的本質。",
+      "author": "Haruki Murakami",
+      "authorInfo": "馬拉松跑者、作家",
+      "category": "limits",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-19",
+      "quote": "如果我放棄，就沒有人會相信女性能跑完26英里。",
+      "author": "Kathrine Switzer",
+      "authorInfo": "波士頓馬拉松女性先驅",
+      "category": "courage",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-20",
+      "quote": "我奔跑，是為了向我的族人證明，我們強大而美麗。",
+      "author": "Cathy Freeman",
+      "authorInfo": "奧運400公尺冠軍",
+      "category": "courage",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-21",
+      "quote": "獨自奔跑並不容易。",
+      "author": "Kibiwott Kandie",
+      "authorInfo": "前半程馬拉松世界紀錄保持者",
+      "category": "courage",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/peres-jepchirchir-world-half-marathon-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-22",
+      "quote": "我決定堅持自己的目標，更積極地奔跑，看看自己能走多遠。",
+      "author": "Brigid Kosgei",
+      "authorInfo": "前女子馬拉松世界紀錄保持者",
+      "category": "courage",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/eliud-kipchoge-athlete-of-year-2019"
+      }
+    },
+    {
+      "id": "runner-word-202612-23",
+      "quote": "我一直夢想著參加奧運。",
+      "author": "Peres Jepchirchir",
+      "authorInfo": "東京奧運馬拉松冠軍",
+      "category": "courage",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/peres-jepchirchir"
+      }
+    },
+    {
+      "id": "runner-word-202612-24",
+      "quote": "我已準備好迎接人生中最重要的一場比賽。",
+      "author": "Eric Liddell",
+      "authorInfo": "1924年奧運400公尺冠軍",
+      "category": "courage",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/heritage/news/centenary-eric-liddell-400m-paris-1924-olympic-games"
+      }
+    },
+    {
+      "id": "runner-word-202612-25",
+      "quote": "我無法想像沒有跑步的生活。",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "奧運馬拉松冠軍",
+      "category": "passion",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-26",
+      "quote": "只為享受其中的樂趣。",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "passion",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerrouj-just-for-the-love-of-the-sport"
+      }
+    },
+    {
+      "id": "runner-word-202612-27",
+      "quote": "跑這一英里，對我來說始終意義非凡。",
+      "author": "Jemma Reekie",
+      "authorInfo": "英國中距離跑者",
+      "category": "passion",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/jepchirchir-tola-great-north-run-half-marathon-2023"
+      }
+    },
+    {
+      "id": "runner-word-202612-28",
+      "quote": "我喜歡以強勁的姿態衝過終點。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "奧運中長跑冠軍",
+      "category": "passion",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/hauts-france-lievin-ingebrigtsen-world-indoor-1500m-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-29",
+      "quote": "我從未料到，人生會有這樣一個篇章。",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "超級馬拉松選手",
+      "category": "passion",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.likethewindmagazine.com",
+        "url": "https://www.likethewindmagazine.com/stories/do-you-think-thats-wise-ultra-runner-courtney-dauwalter-intervi/"
+      }
+    },
+    {
+      "id": "runner-word-202612-30",
+      "quote": "從1999年開始，我已經跑了將近25年。",
+      "author": "Kenenisa Bekele",
+      "authorInfo": "三面奧運金牌得主",
+      "category": "passion",
+      "language": "zh-Hant",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/preview/london-marathon-2024-assefa-kosgei-chepngetich-tola-bekele"
+      }
+    }
+  ]
+}
