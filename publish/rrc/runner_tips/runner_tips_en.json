@@ -14,7 +14,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Run faster for two lampposts, then jog for two. Let the street set your intervals."
     },
     {
       "id": "rt-001-zh-Hans",
@@ -26,7 +28,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "加速跑过两盏路灯，再慢跑经过两盏路灯，让街道替你安排训练。"
     },
     {
       "id": "rt-001-ja",
@@ -38,7 +42,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "街灯2本分は速く、次の2本分はジョギング。街の景色にインターバルを決めてもらいましょう。"
     },
     {
       "id": "rt-001-ko",
@@ -50,7 +56,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "가로등 두 개까지 빠르게, 다음 두 개까지는 천천히. 거리가 구간을 정해 주도록 해보세요."
     },
     {
       "id": "rt-001-es",
@@ -62,7 +70,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Acelera hasta la segunda farola y trota hasta la cuarta. Deja que la calle marque los intervalos."
     },
     {
       "id": "rt-001-de",
@@ -74,7 +84,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Zwei Laternen schnell, zwei im Trab. Lass die Straße deine Intervalle bestimmen."
     },
     {
       "id": "rt-001-fr",
@@ -86,7 +98,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Accélérez sur deux lampadaires, puis trottinez sur deux autres. La rue donne le rythme."
     },
     {
       "id": "rt-001-pt-BR",
@@ -98,7 +112,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Corra mais rápido por dois postes e trote por mais dois. Deixe a rua marcar os intervalos."
     },
     {
       "id": "rt-001-zh-Hant",
@@ -110,7 +126,9 @@
       "source": {
         "title": "Runner’s World · A Beginner’s Guide to Fartlek Workouts",
         "url": "https://www.runnersworld.com/uk/training/a64965783/beginner-fartlek-workouts/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "加速跑過兩盞路燈，再慢跑經過兩盞路燈，讓街道替你安排訓練。"
     },
     {
       "id": "rt-002-en",
@@ -128,7 +146,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Forget your pace for a moment. See if you can comfortably speak a full sentence."
     },
     {
       "id": "rt-002-zh-Hans",
@@ -146,7 +166,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "暂时忘掉手表上的配速，试着用一句完整的话来判断自己的跑步强度。"
     },
     {
       "id": "rt-002-ja",
@@ -164,7 +186,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "ペースを忘れて、一文を楽に言い切れるか試してみましょう。"
     },
     {
       "id": "rt-002-ko",
@@ -182,7 +206,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "잠시 페이스를 잊고 한 문장을 편하게 끝까지 말할 수 있는지 확인해 보세요."
     },
     {
       "id": "rt-002-es",
@@ -200,7 +226,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Olvida el ritmo un momento. Prueba a decir una frase entera sin esfuerzo."
     },
     {
       "id": "rt-002-de",
@@ -218,7 +246,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Vergiss kurz das Tempo. Kannst du entspannt einen ganzen Satz sagen?"
     },
     {
       "id": "rt-002-fr",
@@ -236,7 +266,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Oubliez un instant votre allure. Pouvez-vous dire une phrase entière sans gêne ?"
     },
     {
       "id": "rt-002-pt-BR",
@@ -254,7 +286,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Esqueça o ritmo por um instante. Consegue dizer uma frase inteira sem esforço?"
     },
     {
       "id": "rt-002-zh-Hant",
@@ -272,7 +306,9 @@
           "title": "Boston Athletic Association · Marathon Training",
           "url": "https://www.baa.org/races/boston-marathon/info-for-athletes/boston-marathon-training/"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "暫時忘掉手錶上的配速，試著用一句完整的話來判斷自己的跑步強度。"
     },
     {
       "id": "rt-003-en",
@@ -284,7 +320,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Finish your tempo run feeling like you could have held that pace a little longer."
     },
     {
       "id": "rt-003-zh-Hans",
@@ -296,7 +334,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "结束节奏跑时，试着留下一点「还能再跑一会儿」的余力。"
     },
     {
       "id": "rt-003-ja",
@@ -308,7 +348,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "もう少しこのペースで走れそうなところでテンポ走を終えましょう。"
     },
     {
       "id": "rt-003-ko",
@@ -320,7 +362,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "같은 페이스로 조금 더 달릴 여력이 있을 때 템포 런을 마쳐 보세요."
     },
     {
       "id": "rt-003-es",
@@ -332,7 +376,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Termina el tempo sintiendo que podrías mantener el ritmo un poco más."
     },
     {
       "id": "rt-003-de",
@@ -344,7 +390,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Beende den Tempolauf mit dem Gefühl, das Tempo noch etwas halten zu können."
     },
     {
       "id": "rt-003-fr",
@@ -356,7 +404,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Terminez la séance tempo en sentant que vous pourriez tenir encore un peu."
     },
     {
       "id": "rt-003-pt-BR",
@@ -368,7 +418,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Termine a corrida de ritmo sentindo que ainda conseguiria manter o passo por mais um tempo."
     },
     {
       "id": "rt-003-zh-Hant",
@@ -380,7 +432,9 @@
       "source": {
         "title": "New York Road Runners · Your Guide to Training Terms",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "結束節奏跑時，試著留下一點「還能再跑一會兒」的餘力。"
     },
     {
       "id": "rt-004-en",
@@ -392,7 +446,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagine shifting smoothly through gears. Build speed gradually while keeping your shoulders and hands relaxed."
     },
     {
       "id": "rt-004-zh-Hans",
@@ -404,7 +460,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "想象自己正在平稳地换挡，让速度逐渐提升，同时保持肩膀和双手放松。"
     },
     {
       "id": "rt-004-ja",
@@ -416,7 +474,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "滑らかにギアを上げるイメージで、肩と手の力を抜いたまま加速しましょう。"
     },
     {
       "id": "rt-004-ko",
@@ -428,7 +488,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "부드럽게 기어를 바꾸듯 어깨와 손에 힘을 빼고 서서히 속도를 높여 보세요."
     },
     {
       "id": "rt-004-es",
@@ -440,7 +502,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagina que cambias de marcha con suavidad. Acelera poco a poco con hombros y manos relajados."
     },
     {
       "id": "rt-004-de",
@@ -452,7 +516,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Schalte sanft einen Gang höher. Beschleunige allmählich und halte Schultern und Hände locker."
     },
     {
       "id": "rt-004-fr",
@@ -464,7 +530,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imaginez un changement de vitesse en douceur. Accélérez peu à peu, épaules et mains détendues."
     },
     {
       "id": "rt-004-pt-BR",
@@ -476,7 +544,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagine uma troca suave de marcha. Acelere aos poucos, com ombros e mãos relaxados."
     },
     {
       "id": "rt-004-zh-Hant",
@@ -488,7 +558,9 @@
       "source": {
         "title": "Runner’s World · Running Economy",
         "url": "https://www.runnersworld.com/training/a64150769/what-is-running-economy/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "想象自己正在平穩地換擋，讓速度逐漸提升，同時保持肩膀和雙手放鬆。"
     },
     {
       "id": "rt-005-en",
@@ -506,7 +578,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Shorten your stride on the climb, keep a light rhythm and let your pace slow naturally."
     },
     {
       "id": "rt-005-zh-Hans",
@@ -524,7 +598,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "遇到上坡，试着缩短步幅，保持轻快的节奏，允许配速自然下降。"
     },
     {
       "id": "rt-005-ja",
@@ -542,7 +618,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "上りは歩幅を小さく、リズムは軽快に。ペースは自然に落としてみましょう。"
     },
     {
       "id": "rt-005-ko",
@@ -560,7 +638,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "오르막에서는 보폭을 줄이고 가볍게 발을 옮기며 자연스럽게 속도를 늦춰 보세요."
     },
     {
       "id": "rt-005-es",
@@ -578,7 +658,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Acorta la zancada en las subidas, mantén un paso ágil y deja que el ritmo baje de forma natural."
     },
     {
       "id": "rt-005-de",
@@ -596,7 +678,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Verkürze bergauf die Schritte, bleib locker im Rhythmus und lass das Tempo etwas sinken."
     },
     {
       "id": "rt-005-fr",
@@ -614,7 +698,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "En montée, raccourcissez la foulée, gardez un pas léger et laissez l’allure baisser naturellement."
     },
     {
       "id": "rt-005-pt-BR",
@@ -632,7 +718,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Na subida, encurte a passada, mantenha os passos leves e deixe o ritmo cair naturalmente."
     },
     {
       "id": "rt-005-zh-Hant",
@@ -650,7 +738,9 @@
           "title": "NYRR · Three Ways to Get Faster",
           "url": "https://prod.nyrr.org/news/2025/08/26/three-ways-for-new-runners-to-get-faster"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "遇到上坡，試著縮短步幅，保持輕快的節奏，允許配速自然下降。"
     },
     {
       "id": "rt-006-en",
@@ -662,7 +752,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "VO₂ max tells part of the story. Your race performance depends on how you use that capacity."
     },
     {
       "id": "rt-006-zh-Hans",
@@ -674,7 +766,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "最大摄氧量描述了你的部分运动潜力，一场比赛的成绩则取决于你如何发挥它。"
     },
     {
       "id": "rt-006-ja",
@@ -686,7 +780,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "最大酸素摂取量は可能性の一部。レースではその力をどう生かすかも大切です。"
     },
     {
       "id": "rt-006-ko",
@@ -698,7 +794,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "최대산소섭취량은 잠재력의 일부입니다. 그 힘을 어떻게 쓰느냐에 따라 기록이 달라집니다."
     },
     {
       "id": "rt-006-es",
@@ -710,7 +808,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "El VO₂ máx. refleja parte de tu potencial. El resultado depende de cómo lo aproveches."
     },
     {
       "id": "rt-006-de",
@@ -722,7 +822,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Die VO₂max zeigt einen Teil deines Potenzials. Im Rennen zählt auch, wie du es nutzt."
     },
     {
       "id": "rt-006-fr",
@@ -734,7 +836,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "La VO₂ max révèle une part de votre potentiel. En course, tout dépend aussi de ce que vous en faites."
     },
     {
       "id": "rt-006-pt-BR",
@@ -746,7 +850,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "O VO₂ máximo mostra parte do seu potencial. O resultado depende de como você o aproveita."
     },
     {
       "id": "rt-006-zh-Hant",
@@ -758,7 +864,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance: The Physiology of Champions",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "最大攝氧量描述了你的部分運動潛力，一場比賽的成績則取決於你如何發揮它。"
     },
     {
       "id": "rt-007-en",
@@ -770,7 +878,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Endurance improves when you can sustain a faster pace for the same length of time."
     },
     {
       "id": "rt-007-zh-Hans",
@@ -782,7 +892,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "耐力的进步，也体现在你能以多快的速度，持续跑上多久。"
     },
     {
       "id": "rt-007-ja",
@@ -794,7 +906,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "同じ時間、より速いペースを保てたら、持久力が伸びたしるしです。"
     },
     {
       "id": "rt-007-ko",
@@ -806,7 +920,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "같은 시간 동안 더 빠른 페이스를 유지할 수 있다면 지구력이 좋아진 겁니다."
     },
     {
       "id": "rt-007-es",
@@ -818,7 +934,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Mantener un ritmo más rápido durante el mismo tiempo es señal de mayor resistencia."
     },
     {
       "id": "rt-007-de",
@@ -830,7 +948,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Hältst du ein höheres Tempo genauso lange durch, hat sich deine Ausdauer verbessert."
     },
     {
       "id": "rt-007-fr",
@@ -842,7 +962,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Tenir une allure plus rapide aussi longtemps est un signe de progrès en endurance."
     },
     {
       "id": "rt-007-pt-BR",
@@ -854,7 +976,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Manter um ritmo mais rápido pelo mesmo tempo é sinal de mais resistência."
     },
     {
       "id": "rt-007-zh-Hant",
@@ -866,7 +990,9 @@
       "source": {
         "title": "The Journal of Physiology · Endurance Exercise Performance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/17901124/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "耐力的進步，也體現在你能以多快的速度，持續跑上多久。"
     },
     {
       "id": "rt-008-en",
@@ -878,7 +1004,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "The same pace doesn’t always mean the same effort."
     },
     {
       "id": "rt-008-zh-Hans",
@@ -890,7 +1018,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "相同的配速，并不总是意味着相同的运动强度。"
     },
     {
       "id": "rt-008-ja",
@@ -902,7 +1032,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "同じペースでも、体にかかる負荷は変わります。"
     },
     {
       "id": "rt-008-ko",
@@ -914,7 +1046,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "같은 페이스라도 몸이 느끼는 강도는 달라질 수 있습니다."
     },
     {
       "id": "rt-008-es",
@@ -926,7 +1060,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "El mismo ritmo no siempre supone el mismo esfuerzo."
     },
     {
       "id": "rt-008-de",
@@ -938,7 +1074,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Gleiches Tempo bedeutet nicht immer gleiche Anstrengung."
     },
     {
       "id": "rt-008-fr",
@@ -950,7 +1088,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "À allure égale, l’effort peut varier."
     },
     {
       "id": "rt-008-pt-BR",
@@ -962,7 +1102,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "O mesmo ritmo nem sempre exige o mesmo esforço."
     },
     {
       "id": "rt-008-zh-Hant",
@@ -974,7 +1116,9 @@
       "source": {
         "title": "Polar · What Is Cardiac Drift?",
         "url": "https://www.polar.com/en/guide/cardiac-drift-effect-on-training"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "相同的配速，並不總是意味著相同的運動強度。"
     },
     {
       "id": "rt-009-en",
@@ -986,7 +1130,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "A little energy saved with every step can add up over thousands of strides."
     },
     {
       "id": "rt-009-zh-Hans",
@@ -998,7 +1144,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "每一步节省的一点能量，在数万步之后，都可能成为最后几公里的余力。"
     },
     {
       "id": "rt-009-ja",
@@ -1010,7 +1158,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "一歩ごとの小さな節約が、何万歩も先の余力になります。"
     },
     {
       "id": "rt-009-ko",
@@ -1022,7 +1172,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "한 걸음마다 아낀 작은 에너지가 수만 보 뒤에는 여력이 됩니다."
     },
     {
       "id": "rt-009-es",
@@ -1034,7 +1186,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "La energía que ahorras en cada paso se acumula a lo largo de miles de zancadas."
     },
     {
       "id": "rt-009-de",
@@ -1046,7 +1200,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Was du bei jedem Schritt an Energie sparst, summiert sich über Tausende Schritte."
     },
     {
       "id": "rt-009-fr",
@@ -1058,7 +1214,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "L’énergie économisée à chaque pas s’accumule au fil des milliers de foulées."
     },
     {
       "id": "rt-009-pt-BR",
@@ -1070,7 +1228,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Um pouco de energia poupada a cada passo faz diferença depois de milhares de passadas."
     },
     {
       "id": "rt-009-zh-Hant",
@@ -1082,7 +1242,9 @@
       "source": {
         "title": "Journal of Exercise Rehabilitation · Running Economy: A Comprehensive Review",
         "url": "https://pubmed.ncbi.nlm.nih.gov/31723550/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "每一步節省的一點能量，在數萬步之後，都可能成為最後幾公里的餘力。"
     },
     {
       "id": "rt-010-en",
@@ -1094,7 +1256,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "How you feel in the first kilometre doesn’t always predict the rest of your run."
     },
     {
       "id": "rt-010-zh-Hans",
@@ -1106,7 +1270,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "第一公里的感受，未必能够代表今天整场跑步的状态。"
     },
     {
       "id": "rt-010-ja",
@@ -1118,7 +1284,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "最初の1kmの感覚だけでは、その日の走りは分かりません。"
     },
     {
       "id": "rt-010-ko",
@@ -1130,7 +1298,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "첫 1km의 느낌만으로 오늘 달리기 전체를 판단할 수는 없습니다."
     },
     {
       "id": "rt-010-es",
@@ -1142,7 +1312,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "El primer kilómetro no siempre te dice cómo irá el resto de la carrera."
     },
     {
       "id": "rt-010-de",
@@ -1154,7 +1326,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Wie sich der erste Kilometer anfühlt, sagt wenig über den restlichen Lauf aus."
     },
     {
       "id": "rt-010-fr",
@@ -1166,7 +1340,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Les sensations du premier kilomètre ne préjugent pas toujours de la suite."
     },
     {
       "id": "rt-010-pt-BR",
@@ -1178,7 +1354,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "A sensação do primeiro quilômetro nem sempre indica como será o resto da corrida."
     },
     {
       "id": "rt-010-zh-Hant",
@@ -1190,7 +1368,9 @@
       "source": {
         "title": "220 Triathlon · Why Does the First Part of Your Run Often Feel the Worst?",
         "url": "https://www.220triathlon.com/training/run-training/why-does-the-first-part-of-your-run-often-feel-the-worst"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "第一公里的感受，未必能夠代表今天整場跑步的狀態。"
     },
     {
       "id": "rt-011-en",
@@ -1202,7 +1382,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Compare your natural cadence at an easy pace with your cadence at a faster pace."
     },
     {
       "id": "rt-011-zh-Hans",
@@ -1214,7 +1396,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "分别记录轻松跑和快速跑时的自然步频，看看两者相差多少。"
     },
     {
       "id": "rt-011-ja",
@@ -1226,7 +1410,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "楽なペースと速いペースで、自然なピッチの差を比べましょう。"
     },
     {
       "id": "rt-011-ko",
@@ -1238,7 +1424,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "가볍게 달릴 때와 빠르게 달릴 때의 자연스러운 케이던스를 비교해 보세요."
     },
     {
       "id": "rt-011-es",
@@ -1250,7 +1438,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Compara tu cadencia natural al correr suave y al acelerar."
     },
     {
       "id": "rt-011-de",
@@ -1262,7 +1452,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Vergleiche deine natürliche Schrittfrequenz bei lockerem und schnellem Tempo."
     },
     {
       "id": "rt-011-fr",
@@ -1274,7 +1466,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Comparez votre cadence naturelle à allure facile puis à allure rapide."
     },
     {
       "id": "rt-011-pt-BR",
@@ -1286,7 +1480,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Compare sua cadência natural em ritmo leve e em ritmo mais rápido."
     },
     {
       "id": "rt-011-zh-Hant",
@@ -1298,7 +1494,9 @@
       "source": {
         "title": "PubMed · The Heel-Strike Fallacy and Cadence Beliefs in Distance Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42842126/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "分別記錄輕鬆跑和快速跑時的自然步頻，看看兩者相差多少。"
     },
     {
       "id": "rt-012-en",
@@ -1310,7 +1508,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Hold your pace and take slightly shorter steps for a few moments. Notice how each landing feels."
     },
     {
       "id": "rt-012-zh-Hans",
@@ -1322,7 +1522,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "保持原来的速度，试着用稍小的步幅跑一小段，感受落地时的变化。"
     },
     {
       "id": "rt-012-ja",
@@ -1334,7 +1536,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "速さを変えずに少しだけ歩幅を狭め、着地の感覚を確かめましょう。"
     },
     {
       "id": "rt-012-ko",
@@ -1346,7 +1550,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "같은 속도에서 잠깐 보폭을 줄이고 착지 느낌이 어떻게 달라지는지 살펴보세요."
     },
     {
       "id": "rt-012-es",
@@ -1358,7 +1564,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Mantén el ritmo y acorta un poco la zancada unos instantes. Observa cómo aterrizas."
     },
     {
       "id": "rt-012-de",
@@ -1370,7 +1578,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Halte das Tempo und verkürze kurz die Schritte. Wie fühlt sich das Aufsetzen an?"
     },
     {
       "id": "rt-012-fr",
@@ -1382,7 +1592,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "À allure constante, raccourcissez un peu la foulée et observez vos sensations à chaque appui."
     },
     {
       "id": "rt-012-pt-BR",
@@ -1394,7 +1606,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Mantenha o ritmo e encurte um pouco a passada por alguns instantes. Sinta cada aterrissagem."
     },
     {
       "id": "rt-012-zh-Hant",
@@ -1406,7 +1620,9 @@
       "source": {
         "title": "Heiderscheit et al. · Effects of Step Rate Manipulation on Joint Mechanics During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/20581720/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "保持原來的速度，試著用稍小的步幅跑一小段，感受落地時的變化。"
     },
     {
       "id": "rt-013-en",
@@ -1418,7 +1634,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagine holding a potato chip in each hand. Keep it there without crushing it."
     },
     {
       "id": "rt-013-zh-Hans",
@@ -1430,7 +1648,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "想象手中握着一片薯片，轻轻拿住它，又不让它碎掉。"
     },
     {
       "id": "rt-013-ja",
@@ -1442,7 +1662,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "両手にポテトチップスを1枚ずつ。割らないくらい軽く持つイメージで。"
     },
     {
       "id": "rt-013-ko",
@@ -1454,7 +1676,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "양손에 감자칩을 한 장씩 들었다고 상상하세요. 부서지지 않을 만큼 가볍게 잡아 보세요."
     },
     {
       "id": "rt-013-es",
@@ -1466,7 +1690,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagina que llevas una patata frita en cada mano. Sujétalas sin romperlas."
     },
     {
       "id": "rt-013-de",
@@ -1478,7 +1704,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Stell dir in jeder Hand einen Kartoffelchip vor. Halte ihn, ohne ihn zu zerbrechen."
     },
     {
       "id": "rt-013-fr",
@@ -1490,7 +1718,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imaginez une chips dans chaque main. Tenez-la sans la casser."
     },
     {
       "id": "rt-013-pt-BR",
@@ -1502,7 +1732,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagine uma batata chips em cada mão. Segure sem quebrar."
     },
     {
       "id": "rt-013-zh-Hant",
@@ -1514,7 +1746,9 @@
       "source": {
         "title": "Journal of Experimental Biology · The Metabolic Cost of Human Running: Is Swinging the Arms Worth It?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/25031455/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "想象手中握著一片洋芋片，輕輕拿住它，又不讓它碎掉。"
     },
     {
       "id": "rt-014-en",
@@ -1526,7 +1760,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Count your steps through one full breath. Notice how the number changes as you speed up."
     },
     {
       "id": "rt-014-zh-Hans",
@@ -1538,7 +1774,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "数一数自己在一次完整的呼吸之间跑了多少步，再观察加速后的变化。"
     },
     {
       "id": "rt-014-ja",
@@ -1550,7 +1788,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "一呼吸で何歩進むか数え、加速するとどう変わるか観察しましょう。"
     },
     {
       "id": "rt-014-ko",
@@ -1562,7 +1802,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "한 번 숨을 들이쉬고 내쉬는 동안 걸음 수를 세고 가속하면 어떻게 달라지는지 보세요."
     },
     {
       "id": "rt-014-es",
@@ -1574,7 +1816,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Cuenta los pasos de una respiración completa. ¿Cómo cambia la cifra al acelerar?"
     },
     {
       "id": "rt-014-de",
@@ -1586,7 +1830,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Zähle die Schritte pro Atemzug. Wie ändert sich die Zahl beim Beschleunigen?"
     },
     {
       "id": "rt-014-fr",
@@ -1598,7 +1844,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Comptez vos pas sur un cycle respiratoire. Que se passe-t-il quand vous accélérez ?"
     },
     {
       "id": "rt-014-pt-BR",
@@ -1610,7 +1858,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Conte os passos durante uma respiração completa. Veja como o número muda ao acelerar."
     },
     {
       "id": "rt-014-zh-Hant",
@@ -1622,7 +1872,9 @@
       "source": {
         "title": "Frontiers in Physiology · Breath Tools: Evidence-Based Breathing Strategies",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8967998/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "數一數自己在一次完整的呼吸之間跑了多少步，再觀察加速後的變化。"
     },
     {
       "id": "rt-015-en",
@@ -1634,7 +1886,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Fuelling for a long run begins well before you lace up your shoes."
     },
     {
       "id": "rt-015-zh-Hans",
@@ -1646,7 +1900,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "一场长距离跑的能量准备，在你穿上跑鞋之前就已经开始了。"
     },
     {
       "id": "rt-015-ja",
@@ -1658,7 +1914,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "ロング走のエネルギー補給は、靴ひもを結ぶずっと前から始まっています。"
     },
     {
       "id": "rt-015-ko",
@@ -1670,7 +1928,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "장거리 달리기의 에너지 준비는 신발 끈을 묶기 훨씬 전부터 시작됩니다."
     },
     {
       "id": "rt-015-es",
@@ -1682,7 +1942,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "La preparación energética de una tirada larga empieza mucho antes de atarte las zapatillas."
     },
     {
       "id": "rt-015-de",
@@ -1694,7 +1956,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Die Energieversorgung für den langen Lauf beginnt lange vor dem Schnüren der Schuhe."
     },
     {
       "id": "rt-015-fr",
@@ -1706,7 +1970,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Le plein d’énergie pour une sortie longue commence bien avant de lacer vos chaussures."
     },
     {
       "id": "rt-015-pt-BR",
@@ -1718,7 +1984,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "A preparação nutricional para o longão começa bem antes de amarrar o tênis."
     },
     {
       "id": "rt-015-zh-Hant",
@@ -1730,7 +1998,9 @@
       "source": {
         "title": "Cleveland Clinic · Glycogen",
         "url": "https://my.clevelandclinic.org/health/articles/23509-glycogen"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "一場長距離跑的能量準備，在你穿上跑鞋之前就已經開始了。"
     },
     {
       "id": "rt-016-en",
@@ -1742,7 +2012,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Every gel you plan to take on race day deserves a trial run first."
     },
     {
       "id": "rt-016-zh-Hans",
@@ -1754,7 +2026,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "比赛日的每一包能量胶，都值得提前在训练中试过。"
     },
     {
       "id": "rt-016-ja",
@@ -1766,7 +2040,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "本番で使うジェルは、どれも一度は練習で試しておきましょう。"
     },
     {
       "id": "rt-016-ko",
@@ -1778,7 +2054,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "대회에서 먹을 젤은 모두 미리 훈련에서 시험해 보세요."
     },
     {
       "id": "rt-016-es",
@@ -1790,7 +2068,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Prueba en los entrenamientos cada gel que pienses tomar en la carrera."
     },
     {
       "id": "rt-016-de",
@@ -1802,7 +2082,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Teste jedes Gel für den Wettkampf vorher im Training."
     },
     {
       "id": "rt-016-fr",
@@ -1814,7 +2096,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Testez à l’entraînement chaque gel prévu pour le jour de la course."
     },
     {
       "id": "rt-016-pt-BR",
@@ -1826,7 +2110,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Teste no treino cada gel que pretende usar na prova."
     },
     {
       "id": "rt-016-zh-Hant",
@@ -1838,7 +2124,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Gels",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-gels"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "比賽日的每一包能量膠，都值得提前在訓練中試過。"
     },
     {
       "id": "rt-017-en",
@@ -1850,7 +2138,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Your hydration plan should reflect how much you sweat, how long you run and the weather."
     },
     {
       "id": "rt-017-zh-Hans",
@@ -1862,7 +2152,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "补给计划需要考虑你的出汗情况、运动时长，以及当天的天气。"
     },
     {
       "id": "rt-017-ja",
@@ -1874,7 +2166,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "水分補給は汗の量、走る時間、その日の天候に合わせましょう。"
     },
     {
       "id": "rt-017-ko",
@@ -1886,7 +2180,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "땀의 양과 달리는 시간, 그날의 날씨에 맞춰 수분 보충 계획을 세우세요."
     },
     {
       "id": "rt-017-es",
@@ -1898,7 +2194,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Adapta la hidratación a cuánto sudas, cuánto tiempo corres y al clima."
     },
     {
       "id": "rt-017-de",
@@ -1910,7 +2208,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Passe deinen Trinkplan an Schweißmenge, Laufdauer und Wetter an."
     },
     {
       "id": "rt-017-fr",
@@ -1922,7 +2222,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Adaptez votre hydratation à votre transpiration, à la durée de la sortie et à la météo."
     },
     {
       "id": "rt-017-pt-BR",
@@ -1934,7 +2236,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Planeje a hidratação de acordo com o suor, a duração da corrida e o clima."
     },
     {
       "id": "rt-017-zh-Hant",
@@ -1946,7 +2250,9 @@
       "source": {
         "title": "Australian Institute of Sport · Sports Drinks",
         "url": "https://www.ausport.gov.au/ais/nutrition/supplements/group_a/sports-foods2/sports-drink"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "補給計劃需要考慮你的出汗情況、運動時長，以及當天的天氣。"
     },
     {
       "id": "rt-018-en",
@@ -1958,7 +2264,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "The pre-race pasta dinner is just one small part of a carbohydrate-loading plan."
     },
     {
       "id": "rt-018-zh-Hans",
@@ -1970,7 +2278,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "一顿丰盛的赛前晚餐，只是整个储碳计划中的一小部分。"
     },
     {
       "id": "rt-018-ja",
@@ -1982,7 +2292,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "前夜のパスタは、糖質補給の計画のほんの一部です。"
     },
     {
       "id": "rt-018-ko",
@@ -1994,7 +2306,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "대회 전날 저녁의 파스타는 전체 카보로딩 계획의 한 부분일 뿐입니다."
     },
     {
       "id": "rt-018-es",
@@ -2006,7 +2320,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "La cena de pasta de la víspera es solo una parte de la carga de hidratos."
     },
     {
       "id": "rt-018-de",
@@ -2018,7 +2334,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Die Pasta am Vorabend ist nur ein kleiner Teil des Carboloadings."
     },
     {
       "id": "rt-018-fr",
@@ -2030,7 +2348,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Le dîner de pâtes de la veille ne représente qu’une partie de la recharge glucidique."
     },
     {
       "id": "rt-018-pt-BR",
@@ -2042,7 +2362,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "O macarrão da véspera é só uma parte da carga de carboidratos."
     },
     {
       "id": "rt-018-zh-Hant",
@@ -2054,7 +2376,9 @@
       "source": {
         "title": "World Athletics · Contemporary Nutrition Strategies for Distance Runners",
         "url": "https://worldathletics.org/download/download?filename=6babe10a-9969-407e-b0cd-f7d96df50f51.pdf&urlslug=Contemporary%2BNutrition%2BStrategies%2Bto%2BOptimize%2BPerformance%2Bin%2BDistance%2BRunners%2Band%2BRace%2BWalkers"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "一頓豐盛的賽前晚餐，只是整個儲碳計劃中的一小部分。"
     },
     {
       "id": "rt-019-en",
@@ -2066,7 +2390,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "How sore you feel tomorrow is a poor measure of how effective today’s training was."
     },
     {
       "id": "rt-019-zh-Hans",
@@ -2078,7 +2404,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "肌肉酸痛的程度，并不能直接衡量一次训练的效果。"
     },
     {
       "id": "rt-019-ja",
@@ -2090,7 +2418,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "翌日の筋肉痛の強さだけでは、練習の効果は測れません。"
     },
     {
       "id": "rt-019-ko",
@@ -2102,7 +2432,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "다음 날 근육통의 정도만으로 훈련 효과를 판단하기는 어렵습니다."
     },
     {
       "id": "rt-019-es",
@@ -2114,7 +2446,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Las agujetas de mañana no miden la eficacia del entrenamiento de hoy."
     },
     {
       "id": "rt-019-de",
@@ -2126,7 +2460,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Wie stark der Muskelkater morgen ist, sagt wenig über den Trainingserfolg von heute aus."
     },
     {
       "id": "rt-019-fr",
@@ -2138,7 +2474,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Les courbatures du lendemain sont un mauvais indicateur de l’efficacité de la séance."
     },
     {
       "id": "rt-019-pt-BR",
@@ -2150,7 +2488,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "A dor muscular de amanhã diz pouco sobre a eficácia do treino de hoje."
     },
     {
       "id": "rt-019-zh-Hant",
@@ -2162,7 +2502,9 @@
       "source": {
         "title": "Cleveland Clinic · Should You Work Out When You’re Sore?",
         "url": "https://health.clevelandclinic.org/should-you-workout-when-sore"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "肌肉酸痛的程度，並不能直接衡量一次訓練的效果。"
     },
     {
       "id": "rt-020-en",
@@ -2174,7 +2516,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "If a recovery run leaves you more tired, a day off might serve you better."
     },
     {
       "id": "rt-020-zh-Hans",
@@ -2186,7 +2530,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "如果一次恢复跑让你更加疲惫，今天或许更适合休息。"
     },
     {
       "id": "rt-020-ja",
@@ -2198,7 +2544,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "回復のためのジョグで疲れが増すなら、今日は休む方がよいかもしれません。"
     },
     {
       "id": "rt-020-ko",
@@ -2210,7 +2558,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "회복주로 오히려 더 지친다면 오늘은 쉬는 게 나을 수도 있습니다."
     },
     {
       "id": "rt-020-es",
@@ -2222,7 +2572,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Si el trote de recuperación te deja con más cansancio, quizá convenga descansar."
     },
     {
       "id": "rt-020-de",
@@ -2234,7 +2586,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Wenn dich ein Regenerationslauf noch müder macht, tut dir eine Pause vielleicht besser."
     },
     {
       "id": "rt-020-fr",
@@ -2246,7 +2600,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Si le footing de récupération vous fatigue davantage, une pause pourrait être préférable."
     },
     {
       "id": "rt-020-pt-BR",
@@ -2258,7 +2614,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Se o trote de recuperação aumenta o cansaço, talvez seja melhor descansar."
     },
     {
       "id": "rt-020-zh-Hant",
@@ -2270,7 +2628,9 @@
       "source": {
         "title": "Sports Medicine · Do We Need a Cool-Down After Exercise?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29663142/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "如果一次恢復跑讓你更加疲憊，今天或許更適合休息。"
     },
     {
       "id": "rt-021-en",
@@ -2282,7 +2642,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "When you set an alarm for tomorrow’s run, set a bedtime for tonight as well."
     },
     {
       "id": "rt-021-zh-Hans",
@@ -2294,7 +2656,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "为明天的晨跑设定闹钟时，也为今晚的入睡设定一个时间。"
     },
     {
       "id": "rt-021-ja",
@@ -2306,7 +2670,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "明日の朝ランのアラームをセットするとき、今夜の就寝時間も決めましょう。"
     },
     {
       "id": "rt-021-ko",
@@ -2318,7 +2684,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "내일 아침 달리기 알람을 맞출 때 오늘 밤 잠들 시간도 정해 보세요."
     },
     {
       "id": "rt-021-es",
@@ -2330,7 +2698,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Al poner la alarma para correr mañana, fija también la hora de acostarte hoy."
     },
     {
       "id": "rt-021-de",
@@ -2342,7 +2712,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Stellst du den Wecker für den Morgenlauf, leg auch gleich deine Schlafenszeit fest."
     },
     {
       "id": "rt-021-fr",
@@ -2354,7 +2726,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "En réglant le réveil pour courir demain, fixez aussi votre heure de coucher ce soir."
     },
     {
       "id": "rt-021-pt-BR",
@@ -2366,7 +2740,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Ao programar o alarme para correr amanhã, defina também a hora de dormir hoje."
     },
     {
       "id": "rt-021-zh-Hant",
@@ -2378,7 +2754,9 @@
       "source": {
         "title": "British Journal of Sports Medicine · Sleep and the Athlete: Expert Consensus",
         "url": "https://bjsm.bmj.com/content/55/7/356"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "為明天的晨跑設定鬧鐘時，也為今晚的入睡設定一個時間。"
     },
     {
       "id": "rt-022-en",
@@ -2390,7 +2768,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Your most useful comparison is often your own heart rate over the past few weeks."
     },
     {
       "id": "rt-022-zh-Hans",
@@ -2402,7 +2782,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "今天的心率，和过去几周的自己比较，往往更有参考价值。"
     },
     {
       "id": "rt-022-ja",
@@ -2414,7 +2796,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "今日の心拍数を比べるなら、ここ数週間の自分の記録が参考になります。"
     },
     {
       "id": "rt-022-ko",
@@ -2426,7 +2810,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "오늘 심박수는 지난 몇 주간 자신의 기록과 비교할 때 더 유용합니다."
     },
     {
       "id": "rt-022-es",
@@ -2438,7 +2824,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Compara el pulso de hoy con tus propios registros de las últimas semanas."
     },
     {
       "id": "rt-022-de",
@@ -2450,7 +2838,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Vergleiche deinen heutigen Puls mit deinen eigenen Werten der letzten Wochen."
     },
     {
       "id": "rt-022-fr",
@@ -2462,7 +2852,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Comparez votre pouls du jour à vos propres mesures des dernières semaines."
     },
     {
       "id": "rt-022-pt-BR",
@@ -2474,7 +2866,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Compare a frequência de hoje com seus próprios registros das últimas semanas."
     },
     {
       "id": "rt-022-zh-Hant",
@@ -2486,7 +2880,9 @@
       "source": {
         "title": "American Heart Association · All About Heart Rate",
         "url": "https://www.heart.org/en/health-topics/high-blood-pressure/The-facts-about-high-blood-pressure/all-about-heart-rate-pulse"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "今天的心率，和過去幾周的自己比較，往往更有參考價值。"
     },
     {
       "id": "rt-023-en",
@@ -2498,7 +2894,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "A shoe with 35 mm of cushioning under both the heel and forefoot still has zero drop."
     },
     {
       "id": "rt-023-zh-Hans",
@@ -2510,7 +2908,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "一双前后掌厚度均为 35 毫米的厚底跑鞋，依然属于零落差跑鞋。"
     },
     {
       "id": "rt-023-ja",
@@ -2522,7 +2922,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "かかとも前足部も厚さ35mmなら、厚底でもドロップはゼロです。"
     },
     {
       "id": "rt-023-ko",
@@ -2534,7 +2936,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "뒤꿈치와 앞꿈치 두께가 모두 35mm라면 두꺼운 밑창이라도 제로 드롭입니다."
     },
     {
       "id": "rt-023-es",
@@ -2546,7 +2950,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Con 35 mm tanto en el talón como en el antepié, el drop sigue siendo cero."
     },
     {
       "id": "rt-023-de",
@@ -2558,7 +2964,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Bei je 35 mm unter Ferse und Vorfuß beträgt die Sprengung null."
     },
     {
       "id": "rt-023-fr",
@@ -2570,7 +2978,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Avec 35 mm au talon et à l’avant-pied, le drop reste nul."
     },
     {
       "id": "rt-023-pt-BR",
@@ -2582,7 +2992,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Com 35 mm no calcanhar e na frente do pé, o drop continua sendo zero."
     },
     {
       "id": "rt-023-zh-Hant",
@@ -2594,7 +3006,9 @@
       "source": {
         "title": "REI · How to Choose Running Shoes",
         "url": "https://www.rei.com/learn/expert-advice/running-shoes.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "一雙前後掌厚度均為 35 毫米的厚底跑鞋，依然屬於零落差跑鞋。"
     },
     {
       "id": "rt-024-en",
@@ -2606,7 +3020,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Researchers have cut through carbon plates in racing shoes to investigate their contribution to running economy."
     },
     {
       "id": "rt-024-zh-Hans",
@@ -2618,7 +3034,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "研究人员曾将竞速跑鞋中的碳板切开，来研究它究竟为跑步贡献了多少效率。"
     },
     {
       "id": "rt-024-ja",
@@ -2630,7 +3048,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "走りの効率への影響を調べるため、研究者が競走用シューズのカーボンプレートに切り込みを入れた例があります。"
     },
     {
       "id": "rt-024-ko",
@@ -2642,7 +3062,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "연구진은 러닝 효율에 미치는 영향을 알아보려고 경주화의 카본 플레이트를 절단하기도 했습니다."
     },
     {
       "id": "rt-024-es",
@@ -2654,7 +3076,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Se han cortado placas de carbono de zapatillas de competición para estudiar su efecto en la economía de carrera."
     },
     {
       "id": "rt-024-de",
@@ -2666,7 +3090,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Forschende haben Carbonplatten in Wettkampfschuhen durchtrennt, um ihren Einfluss auf die Laufökonomie zu prüfen."
     },
     {
       "id": "rt-024-fr",
@@ -2678,7 +3104,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Des chercheurs ont découpé des plaques en carbone pour étudier leur effet sur l’économie de course."
     },
     {
       "id": "rt-024-pt-BR",
@@ -2690,7 +3118,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Pesquisadores cortaram placas de carbono de tênis de competição para estudar seu efeito na economia de corrida."
     },
     {
       "id": "rt-024-zh-Hant",
@@ -2702,7 +3132,9 @@
       "source": {
         "title": "Scientific Reports · Longitudinal Bending Stiffness and Running Economy in Vaporfly Shoes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34280602/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "研究人員曾將競速跑鞋中的碳板切開，來研究它究竟為跑步貢獻了多少效率。"
     },
     {
       "id": "rt-025-en",
@@ -2714,7 +3146,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "The runner’s knot is also known as a heel lock, a name that describes exactly what it does."
     },
     {
       "id": "rt-025-zh-Hans",
@@ -2726,7 +3160,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "跑者结还有另一个形象的名字，Heel Lock，意为「锁定脚跟」。"
     },
     {
       "id": "rt-025-ja",
@@ -2738,7 +3174,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "この結び方の別名は「ヒールロック」。その名の通り、かかとを固定します。"
     },
     {
       "id": "rt-025-ko",
@@ -2750,7 +3188,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "러너스 노트의 또 다른 이름은 뒤꿈치를 고정한다는 뜻의 ‘힐 록’입니다."
     },
     {
       "id": "rt-025-es",
@@ -2762,7 +3202,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "El nudo del corredor también se llama heel lock, literalmente «bloqueo del talón»."
     },
     {
       "id": "rt-025-de",
@@ -2774,7 +3216,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Der Läuferknoten heißt auch „Heel Lock“, auf Deutsch Fersenfixierung."
     },
     {
       "id": "rt-025-fr",
@@ -2786,7 +3230,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Le nœud du coureur s’appelle aussi « heel lock », littéralement « verrouillage du talon »."
     },
     {
       "id": "rt-025-pt-BR",
@@ -2798,7 +3244,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "O nó do corredor também é chamado de heel lock, ou trava do calcanhar."
     },
     {
       "id": "rt-025-zh-Hant",
@@ -2810,7 +3258,9 @@
       "source": {
         "title": "ASICS · Running Shoe Lacing Techniques",
         "url": "https://www.asics.com/nz/en-nz/mk/choosing-the-right-running-shoe/lacing"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "跑者結還有另一個形象的名字，Heel Lock，意為「鎖定腳跟」。"
     },
     {
       "id": "rt-026-en",
@@ -2822,7 +3272,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Split 60 km a week evenly between two pairs, and each will cover about 1,560 km a year."
     },
     {
       "id": "rt-026-zh-Hans",
@@ -2834,7 +3286,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "如果每周跑 60 公里，平均分给两双跑鞋，一年后每双都会累计约 1,560 公里。"
     },
     {
       "id": "rt-026-ja",
@@ -2846,7 +3300,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "週60kmを2足で均等に走ると、1年で1足あたり約1,560kmになります。"
     },
     {
       "id": "rt-026-ko",
@@ -2858,7 +3314,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "주 60km를 두 켤레로 똑같이 나눠 달리면 1년에 한 켤레당 약 1,560km입니다."
     },
     {
       "id": "rt-026-es",
@@ -2870,7 +3328,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Si repartes 60 km semanales entre dos pares por igual, cada uno sumará unos 1.560 km al año."
     },
     {
       "id": "rt-026-de",
@@ -2882,7 +3342,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Verteilst du 60 km pro Woche gleichmäßig auf zwei Paar, kommen pro Paar rund 1.560 km im Jahr zusammen."
     },
     {
       "id": "rt-026-fr",
@@ -2894,7 +3356,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "À 60 km par semaine répartis entre deux paires à parts égales, chacune parcourt environ 1 560 km par an."
     },
     {
       "id": "rt-026-pt-BR",
@@ -2906,7 +3370,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Divida 60 km semanais igualmente entre dois pares e cada um acumulará cerca de 1.560 km por ano."
     },
     {
       "id": "rt-026-zh-Hant",
@@ -2918,7 +3384,9 @@
       "source": {
         "title": "Malisoux et al. · Can Parallel Use of Different Running Shoes Decrease Injury Risk?",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24286345/"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "如果每周跑 60 公里，平均分給兩雙跑鞋，一年後每雙都會累計約 1,560 公里。"
     },
     {
       "id": "rt-027-en",
@@ -2930,7 +3398,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Sweat cools you most effectively when it evaporates. Sweat that simply drips away provides much less cooling."
     },
     {
       "id": "rt-027-zh-Hans",
@@ -2942,7 +3412,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "真正帮助身体散热的是汗水的蒸发，而那些滴落的汗水带走的热量有限。"
     },
     {
       "id": "rt-027-ja",
@@ -2954,7 +3426,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "汗が体を冷やすのは主に蒸発するとき。流れ落ちる汗の冷却効果はわずかです。"
     },
     {
       "id": "rt-027-ko",
@@ -2966,7 +3440,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "땀은 증발할 때 몸을 가장 잘 식힙니다. 흘러내리는 땀의 냉각 효과는 작습니다."
     },
     {
       "id": "rt-027-es",
@@ -2978,7 +3454,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "El sudor enfría sobre todo al evaporarse. El que gotea disipa mucho menos calor."
     },
     {
       "id": "rt-027-de",
@@ -2990,7 +3468,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Schweiß kühlt vor allem beim Verdunsten. Tropft er ab, kühlt er deutlich weniger."
     },
     {
       "id": "rt-027-fr",
@@ -3002,7 +3482,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "La sueur refroidit surtout en s’évaporant. Celle qui ruisselle évacue bien moins de chaleur."
     },
     {
       "id": "rt-027-pt-BR",
@@ -3014,7 +3496,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "O suor resfria mais ao evaporar. O que apenas escorre retira bem menos calor."
     },
     {
       "id": "rt-027-zh-Hant",
@@ -3026,7 +3510,9 @@
       "source": {
         "title": "US National Weather Service · Heat Safety",
         "url": "https://www.weather.gov/media/pah/WeatherEducation/heatsafety.pdf"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "真正幫助身體散熱的是汗水的蒸發，而那些滴落的汗水帶走的熱量有限。"
     },
     {
       "id": "rt-028-en",
@@ -3038,7 +3524,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "On a windy day, a steady effort may produce a constantly changing pace."
     },
     {
       "id": "rt-028-zh-Hans",
@@ -3050,7 +3538,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "在有风的日子里，稳定的体感可能意味着不断变化的配速。"
     },
     {
       "id": "rt-028-ja",
@@ -3062,7 +3552,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "風の強い日は、力加減が同じでもペースは刻々と変わります。"
     },
     {
       "id": "rt-028-ko",
@@ -3074,7 +3566,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "바람이 강한 날에는 같은 힘으로 달려도 페이스가 계속 달라질 수 있습니다."
     },
     {
       "id": "rt-028-es",
@@ -3086,7 +3580,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "En días de viento, un esfuerzo constante puede dar lugar a ritmos muy distintos."
     },
     {
       "id": "rt-028-de",
@@ -3098,7 +3594,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Bei Wind kann das Tempo trotz gleichmäßiger Anstrengung ständig wechseln."
     },
     {
       "id": "rt-028-fr",
@@ -3110,7 +3608,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Par temps venteux, l’allure peut varier sans cesse à effort constant."
     },
     {
       "id": "rt-028-pt-BR",
@@ -3122,7 +3622,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Em dias de vento, o ritmo pode variar o tempo todo mesmo com esforço constante."
     },
     {
       "id": "rt-028-zh-Hant",
@@ -3134,7 +3636,9 @@
       "source": {
         "title": "Journal of Applied Physiology · Air Speed and Direction During Running",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38867667/"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "在有風的日子里，穩定的體感可能意味著不斷變化的配速。"
     },
     {
       "id": "rt-029-en",
@@ -3146,7 +3650,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "As spring turns into summer, give your running pace permission to change with the season."
     },
     {
       "id": "rt-029-zh-Hans",
@@ -3158,7 +3664,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "从春天跑进夏天时，允许自己的配速随着季节一起变化。"
     },
     {
       "id": "rt-029-ja",
@@ -3170,7 +3678,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "春から夏へ。季節に合わせて走るペースも変えていいのです。"
     },
     {
       "id": "rt-029-ko",
@@ -3182,7 +3692,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "봄에서 여름으로 넘어갈 때는 페이스도 계절에 따라 달라져도 괜찮습니다."
     },
     {
       "id": "rt-029-es",
@@ -3194,7 +3706,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Deja que tu ritmo cambie con la estación cuando la primavera dé paso al verano."
     },
     {
       "id": "rt-029-de",
@@ -3206,7 +3720,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Wenn der Frühling zum Sommer wird, darf sich auch dein Lauftempo ändern."
     },
     {
       "id": "rt-029-fr",
@@ -3218,7 +3734,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Quand le printemps fait place à l’été, laissez votre allure évoluer avec la saison."
     },
     {
       "id": "rt-029-pt-BR",
@@ -3230,7 +3748,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "Na passagem da primavera para o verão, permita que seu ritmo mude com a estação."
     },
     {
       "id": "rt-029-zh-Hant",
@@ -3242,7 +3762,9 @@
       "source": {
         "title": "CDC / NIOSH · Acclimatization",
         "url": "https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html"
-      }
+      },
+      "footerType": "takeaway",
+      "footerBody": "從春天跑進夏天時，允許自己的配速隨著季節一起變化。"
     },
     {
       "id": "rt-030-en",
@@ -3254,7 +3776,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Try a 5K where your final kilometre is the fastest of the five."
     },
     {
       "id": "rt-030-zh-Hans",
@@ -3266,7 +3790,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "选择一次 5 公里跑，试着让最后一公里成为全程最快的一公里。"
     },
     {
       "id": "rt-030-ja",
@@ -3278,7 +3804,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "5km走で、最後の1kmをいちばん速く走ってみましょう。"
     },
     {
       "id": "rt-030-ko",
@@ -3290,7 +3818,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "5km를 달릴 때 마지막 1km를 가장 빠르게 달려 보세요."
     },
     {
       "id": "rt-030-es",
@@ -3302,7 +3832,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Prueba a correr 5 km haciendo el último kilómetro más rápido que los demás."
     },
     {
       "id": "rt-030-de",
@@ -3314,7 +3846,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Versuche bei einem 5-km-Lauf, den letzten Kilometer am schnellsten zu laufen."
     },
     {
       "id": "rt-030-fr",
@@ -3326,7 +3860,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Sur 5 km, essayez de faire du dernier kilomètre le plus rapide."
     },
     {
       "id": "rt-030-pt-BR",
@@ -3338,7 +3874,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Em uma corrida de 5 km, tente fazer do último quilômetro o mais rápido."
     },
     {
       "id": "rt-030-zh-Hant",
@@ -3350,7 +3888,9 @@
       "source": {
         "title": "New York Road Runners · Negative Split",
         "url": "https://prod.nyrr.org/news/2021/09/02/new-runner-resource-training-terms"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "選擇一次 5 公里跑，試著讓最後一公里成為全程最快的一公里。"
     },
     {
       "id": "rt-031-en",
@@ -3362,7 +3902,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "During your taper, finish at the planned distance, even if your legs feel surprisingly fresh."
     },
     {
       "id": "rt-031-zh-Hans",
@@ -3374,7 +3916,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "如果你正处于减量期，即使感觉状态很好，也试着在计划的终点停下来。"
     },
     {
       "id": "rt-031-ja",
@@ -3386,7 +3930,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "調整期は脚が軽くても、予定の距離で切り上げましょう。"
     },
     {
       "id": "rt-031-ko",
@@ -3398,7 +3944,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "테이퍼링 중에는 다리가 가벼워도 계획한 거리에서 멈춰 보세요."
     },
     {
       "id": "rt-031-es",
@@ -3410,7 +3958,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Durante la puesta a punto, termina en la distancia prevista aunque sientas las piernas ligeras."
     },
     {
       "id": "rt-031-de",
@@ -3422,7 +3972,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Beende den Lauf im Tapering nach der geplanten Distanz, auch wenn die Beine frisch sind."
     },
     {
       "id": "rt-031-fr",
@@ -3434,7 +3986,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Pendant l’affûtage, arrêtez-vous à la distance prévue, même si les jambes sont légères."
     },
     {
       "id": "rt-031-pt-BR",
@@ -3446,7 +4000,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "No polimento, termine na distância planejada, mesmo com as pernas leves."
     },
     {
       "id": "rt-031-zh-Hant",
@@ -3458,7 +4014,9 @@
       "source": {
         "title": "PLOS ONE · Effects of Tapering on Performance in Endurance Athletes",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37163550/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "如果你正處於減量期，即使感覺狀態很好，也試著在計劃的終點停下來。"
     },
     {
       "id": "rt-032-en",
@@ -3476,7 +4034,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Look ahead to the next bend and choose a smooth, direct line whenever it’s safe."
     },
     {
       "id": "rt-032-zh-Hans",
@@ -3494,7 +4054,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "经过连续弯道时，提前观察下一个弯心，在安全范围内选择平顺的路线。"
     },
     {
       "id": "rt-032-ja",
@@ -3512,7 +4074,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "次のカーブに目を向け、安全な範囲で滑らかに最短ラインを取りましょう。"
     },
     {
       "id": "rt-032-ko",
@@ -3530,7 +4094,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "다음 커브를 미리 보고 안전한 범위에서 부드럽고 짧은 경로를 선택하세요."
     },
     {
       "id": "rt-032-es",
@@ -3548,7 +4114,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Mira hacia la siguiente curva y elige una trayectoria fluida y directa siempre que sea seguro."
     },
     {
       "id": "rt-032-de",
@@ -3566,7 +4134,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Blicke zur nächsten Kurve und wähle eine flüssige, direkte Linie, sofern es sicher ist."
     },
     {
       "id": "rt-032-fr",
@@ -3584,7 +4154,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Anticipez le prochain virage et choisissez une trajectoire fluide et directe si vous pouvez le faire sans risque."
     },
     {
       "id": "rt-032-pt-BR",
@@ -3602,7 +4174,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "Olhe para a próxima curva e escolha uma trajetória suave e direta quando for seguro."
     },
     {
       "id": "rt-032-zh-Hant",
@@ -3620,7 +4194,9 @@
           "title": "AIMS / IAAF · Course Measurement",
           "url": "https://aims-worldrunning.org/measurement/IAAFNews.pdf"
         }
-      ]
+      ],
+      "footerType": "practice",
+      "footerBody": "經過連續彎道時，提前觀察下一個彎心，在安全範圍內選擇平順的路線。"
     },
     {
       "id": "rt-033-en",
@@ -3632,7 +4208,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Before your next long run, write down your pacing and fuelling plan. Then put it to the test."
     },
     {
       "id": "rt-033-zh-Hans",
@@ -3644,7 +4222,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "在长距离训练前，先写下计划配速和补给时间，再用这次训练检验它们。"
     },
     {
       "id": "rt-033-ja",
@@ -3656,7 +4236,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "ロング走の前にペースと補給のタイミングを書き出し、実際に試しましょう。"
     },
     {
       "id": "rt-033-ko",
@@ -3668,7 +4250,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "장거리 훈련 전에 페이스와 보급 시간을 적고 직접 시험해 보세요."
     },
     {
       "id": "rt-033-es",
@@ -3680,7 +4264,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Antes de tu próxima tirada larga, anota el ritmo y los momentos de avituallamiento. Ponlos a prueba."
     },
     {
       "id": "rt-033-de",
@@ -3692,7 +4278,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Notiere vor dem langen Lauf dein Tempo und die Verpflegungszeiten. Teste den Plan unterwegs."
     },
     {
       "id": "rt-033-fr",
@@ -3704,7 +4292,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Avant la sortie longue, notez votre allure et vos horaires de ravitaillement. Testez ce plan en chemin."
     },
     {
       "id": "rt-033-pt-BR",
@@ -3716,7 +4306,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Antes do longão, anote o ritmo e os horários de reposição. Teste o plano na prática."
     },
     {
       "id": "rt-033-zh-Hant",
@@ -3728,7 +4320,9 @@
       "source": {
         "title": "PLOS Computational Biology · Metabolic Factors Limiting Performance in Marathon Runners",
         "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371%2Fjournal.pcbi.1000960"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "在長距離訓練前，先寫下計劃配速和補給時間，再用這次訓練檢驗它們。"
     },
     {
       "id": "rt-034-en",
@@ -3740,7 +4334,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Think of your next 20K as four consecutive 5Ks. Focus on just one at a time."
     },
     {
       "id": "rt-034-zh-Hans",
@@ -3752,7 +4348,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "试着把一次 20 公里的长跑，想象成四次连续的 5 公里跑。"
     },
     {
       "id": "rt-034-ja",
@@ -3764,7 +4362,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "20kmを5kmずつ4回に分けて考え、目の前の5kmに集中しましょう。"
     },
     {
       "id": "rt-034-ko",
@@ -3776,7 +4376,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "20km를 5km씩 네 번으로 나눠 생각하고 지금 달리는 구간에만 집중하세요."
     },
     {
       "id": "rt-034-es",
@@ -3788,7 +4390,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imagina que tus 20 km son cuatro tramos de 5 km. Concéntrate en uno cada vez."
     },
     {
       "id": "rt-034-de",
@@ -3800,7 +4404,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Stell dir 20 km als viermal 5 km vor. Konzentriere dich auf jeweils einen Abschnitt."
     },
     {
       "id": "rt-034-fr",
@@ -3812,7 +4418,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Imaginez quatre fois 5 km pour votre sortie de 20 km. Concentrez-vous sur un tronçon à la fois."
     },
     {
       "id": "rt-034-pt-BR",
@@ -3824,7 +4432,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Pense nos 20 km como quatro trechos de 5 km. Concentre-se em um de cada vez."
     },
     {
       "id": "rt-034-zh-Hant",
@@ -3836,7 +4446,9 @@
       "source": {
         "title": "Runner’s World · Mental Tips for the Marathon",
         "url": "https://www.runnersworld.com/training/a73512965/marathon-mental-tips/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "試著把一次 20 公里的長跑，想象成四次連續的 5 公里跑。"
     },
     {
       "id": "rt-035-en",
@@ -3848,7 +4460,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Speak to yourself the way you would encourage a friend running beside you."
     },
     {
       "id": "rt-035-zh-Hans",
@@ -3860,7 +4474,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "用你会鼓励一位跑友的方式，试着和自己说话。"
     },
     {
       "id": "rt-035-ja",
@@ -3872,7 +4488,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "隣を走る仲間を励ますように、自分にも声をかけてみましょう。"
     },
     {
       "id": "rt-035-ko",
@@ -3884,7 +4502,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "옆에서 달리는 친구를 응원하듯 자신에게 말을 건네 보세요."
     },
     {
       "id": "rt-035-es",
@@ -3896,7 +4516,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Háblate como animarías a un amigo que corre a tu lado."
     },
     {
       "id": "rt-035-de",
@@ -3908,7 +4530,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Sprich dir so Mut zu, wie du jemanden ermutigen würdest, der neben dir läuft."
     },
     {
       "id": "rt-035-fr",
@@ -3920,7 +4544,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Parlez-vous comme vous encourageriez un ami qui court à vos côtés."
     },
     {
       "id": "rt-035-pt-BR",
@@ -3932,7 +4558,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Fale consigo como incentivaria um amigo correndo ao seu lado."
     },
     {
       "id": "rt-035-zh-Hant",
@@ -3944,7 +4572,9 @@
       "source": {
         "title": "Blanchfield et al. · Talking Yourself Out of Exhaustion",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24121242/"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "用你會鼓勵一位跑友的方式，試著和自己說話。"
     },
     {
       "id": "rt-036-en",
@@ -3956,7 +4586,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Say the same sentence at different paces. Notice where you need to pause for breath."
     },
     {
       "id": "rt-036-zh-Hans",
@@ -3968,7 +4600,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "试着在不同配速下说出同一句话，听听呼吸在哪里打断了它。"
     },
     {
       "id": "rt-036-ja",
@@ -3980,7 +4614,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "同じ文を違うペースで言ってみて、どこで息継ぎが必要か確かめましょう。"
     },
     {
       "id": "rt-036-ko",
@@ -3992,7 +4628,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "여러 페이스에서 같은 문장을 말하며 어디서 숨을 고르게 되는지 들어 보세요."
     },
     {
       "id": "rt-036-es",
@@ -4004,7 +4642,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Repite la misma frase a distintos ritmos. Fíjate en dónde paras a respirar."
     },
     {
       "id": "rt-036-de",
@@ -4016,7 +4656,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Sag denselben Satz bei unterschiedlichem Tempo. Wann musst du Luft holen?"
     },
     {
       "id": "rt-036-fr",
@@ -4028,7 +4670,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Dites la même phrase à différentes allures. Où devez-vous reprendre votre souffle ?"
     },
     {
       "id": "rt-036-pt-BR",
@@ -4040,7 +4684,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "Diga a mesma frase em ritmos diferentes. Observe onde precisa parar para respirar."
     },
     {
       "id": "rt-036-zh-Hant",
@@ -4052,7 +4698,9 @@
       "source": {
         "title": "CDC · Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physicalactivity/basics/measuring/index.html"
-      }
+      },
+      "footerType": "practice",
+      "footerBody": "試著在不同配速下說出同一句話，聽聽呼吸在哪裡打斷了它。"
     },
     {
       "id": "rt-037-en",
@@ -4064,7 +4712,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "At exactly 4:15 per kilometre, you would finish a marathon in approximately 2:59:20."
     },
     {
       "id": "rt-037-zh-Hans",
@@ -4076,7 +4726,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "如果始终保持每公里 4 分 15 秒的配速，你将以约 2:59:20 完成马拉松。"
     },
     {
       "id": "rt-037-ja",
@@ -4088,7 +4740,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "1kmを4分15秒で走り続けると、フルマラソンは約2時間59分20秒です。"
     },
     {
       "id": "rt-037-ko",
@@ -4100,7 +4754,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "1km당 4분 15초를 유지하면 마라톤 완주 기록은 약 2시간 59분 20초입니다."
     },
     {
       "id": "rt-037-es",
@@ -4112,7 +4768,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "A 4:15 por kilómetro, terminarías el maratón en unas 2:59:20."
     },
     {
       "id": "rt-037-de",
@@ -4124,7 +4782,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Bei genau 4:15 min/km läufst du den Marathon in etwa 2:59:20 Stunden."
     },
     {
       "id": "rt-037-fr",
@@ -4136,7 +4796,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "À 4 min 15 s au kilomètre, vous finiriez le marathon en environ 2 h 59 min 20 s."
     },
     {
       "id": "rt-037-pt-BR",
@@ -4148,7 +4810,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "A 4min15s por quilômetro, você completaria a maratona em cerca de 2h59min20s."
     },
     {
       "id": "rt-037-zh-Hant",
@@ -4160,7 +4824,9 @@
       "source": {
         "title": "World Athletics · Marathon History",
         "url": "https://www.worldathletics.org/en/disciplines/road-running/marathon"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "如果始終保持每公里 4 分 15 秒的配速，你將以約 2:59:20 完成馬拉松。"
     },
     {
       "id": "rt-038-en",
@@ -4178,7 +4844,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "A four-minute mile is equivalent to holding a pace of approximately 2:29 per kilometre."
     },
     {
       "id": "rt-038-zh-Hans",
@@ -4196,7 +4864,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "四分钟跑完一英里，相当于以每公里约 2 分 29 秒的配速持续奔跑。"
     },
     {
       "id": "rt-038-ja",
@@ -4214,7 +4884,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "1マイル4分は、1kmあたり約2分29秒のペースです。"
     },
     {
       "id": "rt-038-ko",
@@ -4232,7 +4904,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "1마일을 4분에 달리려면 1km당 약 2분 29초의 페이스가 필요합니다."
     },
     {
       "id": "rt-038-es",
@@ -4250,7 +4924,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "Una milla en cuatro minutos equivale a un ritmo de unos 2:29 por kilómetro."
     },
     {
       "id": "rt-038-de",
@@ -4268,7 +4944,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "Eine Meile in vier Minuten entspricht etwa 2:29 min/km."
     },
     {
       "id": "rt-038-fr",
@@ -4286,7 +4964,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "Un mile en quatre minutes équivaut à environ 2 min 29 s au kilomètre."
     },
     {
       "id": "rt-038-pt-BR",
@@ -4304,7 +4984,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "Uma milha em quatro minutos equivale a cerca de 2min29s por quilômetro."
     },
     {
       "id": "rt-038-zh-Hant",
@@ -4322,7 +5004,9 @@
           "title": "World Athletics · Landmark Moments in Athletics",
           "url": "https://www.worldathletics.org/en/news/fab-five-landmark-moments-in-athletics"
         }
-      ]
+      ],
+      "footerType": "fact",
+      "footerBody": "四分鐘跑完一英里，相當於以每公里約 2 分 29 秒的配速持續奔跑。"
     },
     {
       "id": "rt-039-en",
@@ -4334,7 +5018,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "A 3:30 marathon pacer needs to average approximately 4:59 per kilometre."
     },
     {
       "id": "rt-039-zh-Hans",
@@ -4346,7 +5032,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "一位目标完赛时间为 3 小时 30 分的全马兔子，需要保持约 4′59″/km 的平均配速。"
     },
     {
       "id": "rt-039-ja",
@@ -4358,7 +5046,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "フルマラソンの3時間30分ペーサーは、平均で1km約4分59秒を刻みます。"
     },
     {
       "id": "rt-039-ko",
@@ -4370,7 +5060,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "마라톤 3시간 30분 페이스메이커의 평균 페이스는 1km당 약 4분 59초입니다."
     },
     {
       "id": "rt-039-es",
@@ -4382,7 +5074,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Una liebre de maratón de 3 h 30 min debe promediar unos 4:59 por kilómetro."
     },
     {
       "id": "rt-039-de",
@@ -4394,7 +5088,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Wer den Marathon als Pacer in 3:30 Stunden läuft, braucht im Schnitt rund 4:59 min/km."
     },
     {
       "id": "rt-039-fr",
@@ -4406,7 +5102,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Un meneur d’allure pour 3 h 30 au marathon court en moyenne à environ 4 min 59 s au kilomètre."
     },
     {
       "id": "rt-039-pt-BR",
@@ -4418,7 +5116,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Um marcador de ritmo para 3h30 na maratona precisa manter a média de cerca de 4min59s por quilômetro."
     },
     {
       "id": "rt-039-zh-Hant",
@@ -4430,7 +5130,9 @@
       "source": {
         "title": "盐城新闻网 · 马拉松官方配速员与“兔子”",
         "url": "https://www.ycnews.cn/ycyw/2025/03-16/9kwKN5pk.html"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "一位目標完賽時間為 3 小時 30 分的全馬兔子，需要保持約 4′59″/km 的平均配速。"
     },
     {
       "id": "rt-040-en",
@@ -4442,7 +5144,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "A marathon on a standard 400-metre track would take 105 full laps plus another 195 metres."
     },
     {
       "id": "rt-040-zh-Hans",
@@ -4454,7 +5158,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "沿着标准跑道第一道的测量线跑完一场马拉松，需要跑 105 圈，再加 195 米。"
     },
     {
       "id": "rt-040-ja",
@@ -4466,7 +5172,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "400mトラックの第1レーンでフルマラソンを走ると、105周とあと195mです。"
     },
     {
       "id": "rt-040-ko",
@@ -4478,7 +5186,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "400m 트랙 1번 레인에서 마라톤을 완주하려면 105바퀴를 돌고 195m를 더 달려야 합니다."
     },
     {
       "id": "rt-040-es",
@@ -4490,7 +5200,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Un maratón en la primera calle de una pista de 400 m son 105 vueltas completas y 195 m más."
     },
     {
       "id": "rt-040-de",
@@ -4502,7 +5214,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Auf der Innenbahn einer 400-m-Bahn sind es bis zum Marathonziel 105 Runden und weitere 195 m."
     },
     {
       "id": "rt-040-fr",
@@ -4514,7 +5228,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Au premier couloir d’une piste de 400 m, un marathon représente 105 tours et 195 m de plus."
     },
     {
       "id": "rt-040-pt-BR",
@@ -4526,7 +5242,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "Na primeira raia de uma pista de 400 m, uma maratona equivale a 105 voltas mais 195 m."
     },
     {
       "id": "rt-040-zh-Hant",
@@ -4538,7 +5256,9 @@
       "source": {
         "title": "World Athletics · Track and Field Facilities Manual: 400m Standard Track",
         "url": "https://worldathletics.org/download/download?filename=90af96aa-3d93-4e8f-a295-40c0c971c20f.pdf&urlslug=IAAF%2BTrack%2Band%2BField%2BFacilities%2BManual%2B2008%2BEdition%2B-%2BMarking%2BPlan%2B400m%2BStandard%2BTrack"
-      }
+      },
+      "footerType": "fact",
+      "footerBody": "沿著標準跑道第一道的測量線跑完一場馬拉松，需要跑 105 圈，再加 195 米。"
     }
   ]
 }
