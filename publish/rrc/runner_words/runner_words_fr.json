@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "runner_words_fr",
+  "language": "fr",
+  "updatedAt": "2026-12-26",
+  "items": [
+    {
+      "id": "runner-word-202612-01",
+      "quote": "Pour moi, courir, c’est vivre.",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "Champion olympique du marathon",
+      "category": "philosophy",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-02",
+      "quote": "Si tu veux courir, cours un mile. Si tu veux vivre une autre vie, cours un marathon.",
+      "author": "Emil Zátopek",
+      "authorInfo": "Quadruple champion olympique",
+      "category": "philosophy",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "bupgrs.univ-saida.dz",
+        "url": "https://bupgrs.univ-saida.dz/doc_num.php?explnum_id=988#page=2"
+      }
+    },
+    {
+      "id": "runner-word-202612-03",
+      "quote": "Courir me libère l’esprit.",
+      "author": "Paula Radcliffe",
+      "authorInfo": "Ancienne recordwoman du monde du marathon",
+      "category": "philosophy",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.theguardian.com",
+        "url": "https://www.theguardian.com/sport/2005/nov/06/athletics.features"
+      }
+    },
+    {
+      "id": "runner-word-202612-04",
+      "quote": "Je suis né pour courir. C’est le plus beau cadeau que la vie m’ait fait.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "philosophy",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-championships/world-athletics-championships-budapest-2023-7138987/news/news/jakob-ingebrigtsen-wants-to-carve-his-own-legacy-in-budapest"
+      }
+    },
+    {
+      "id": "runner-word-202612-05",
+      "quote": "L’essentiel de ce que je sais sur l’écriture, je l’ai appris en courant chaque jour.",
+      "author": "Haruki Murakami",
+      "authorInfo": "Marathonien et romancier",
+      "category": "philosophy",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-06",
+      "quote": "Je trouve ça génial, tout ce dont on est capable.",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "Ultramarathonienne",
+      "category": "philosophy",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.irunfar.com",
+        "url": "https://www.irunfar.com/courtney-dauwalter-2018-western-states-100-champion-interview"
+      }
+    },
+    {
+      "id": "runner-word-202612-07",
+      "quote": "Reviens jour après jour.",
+      "author": "Des Linden",
+      "authorInfo": "Vainqueure du marathon de Boston",
+      "category": "discipline",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=KgLcD7pLrvY"
+      }
+    },
+    {
+      "id": "runner-word-202612-08",
+      "quote": "J’ai travaillé dur ces dix dernières années.",
+      "author": "Meb Keflezighi",
+      "authorInfo": "Vainqueur du marathon de Boston",
+      "category": "discipline",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/keflezighi-a-wiser-more-confident-runner"
+      }
+    },
+    {
+      "id": "runner-word-202612-09",
+      "quote": "J’ai l’impression de tout juste commencer.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "discipline",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/tokyo-olympic-games-men-1500m-report"
+      }
+    },
+    {
+      "id": "runner-word-202612-10",
+      "quote": "J’ai appris à être patiente et à courir ma propre course.",
+      "author": "Sifan Hassan",
+      "authorInfo": "Championne olympique du marathon à Paris",
+      "category": "discipline",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kelvin-kiptum-sifan-hassan-london-marathon"
+      }
+    },
+    {
+      "id": "runner-word-202612-11",
+      "quote": "Il ne faut pas s’entraîner à l’excès, il faut bien s’entraîner.",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "discipline",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/hicham-el-guerrouj-achieving-greatness"
+      }
+    },
+    {
+      "id": "runner-word-202612-12",
+      "quote": "J’aimerais terminer un marathon par an aussi longtemps que possible.",
+      "author": "Haruki Murakami",
+      "authorInfo": "Marathonien et romancier",
+      "category": "discipline",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.runnersworld.com",
+        "url": "https://www.runnersworld.com/runners-stories/a20845602/im-a-runner-haruki-murakami/"
+      }
+    },
+    {
+      "id": "runner-word-202612-13",
+      "quote": "Je voulais juste courir ma propre course, alors j’ai suivi mon instinct.",
+      "author": "Joan Benoit Samuelson",
+      "authorInfo": "Première championne olympique du marathon",
+      "category": "limits",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles"
+      }
+    },
+    {
+      "id": "runner-word-202612-14",
+      "quote": "À 14 ans, je rêvais de devenir athlète. J’ai travaillé dur et beaucoup souffert, mais ça en valait la peine.",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "limits",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerroujs-brussels-memories-gevaert-strong"
+      }
+    },
+    {
+      "id": "runner-word-202612-15",
+      "quote": "C’est un tout nouveau défi pour moi.",
+      "author": "Haile Gebrselassie",
+      "authorInfo": "Double champion olympique du 10 000 m",
+      "category": "limits",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/gebrselassie-confirms-marathon-debut-in-londo"
+      }
+    },
+    {
+      "id": "runner-word-202612-16",
+      "quote": "Mon objectif principal est de devenir le meilleur coureur de tous les temps.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "limits",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7180312/news/feature/jakob-ingebrigtsen-eternal-quest"
+      }
+    },
+    {
+      "id": "runner-word-202612-17",
+      "quote": "Je veux revenir ici pour courir vite.",
+      "author": "Kelvin Kiptum",
+      "authorInfo": "Légende du marathon",
+      "category": "limits",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/kelvin-kiptum-target-marathon-record-rotterdam-2024"
+      }
+    },
+    {
+      "id": "runner-word-202612-18",
+      "quote": "Donner le meilleur de soi dans ses propres limites, voilà l’essence de la course à pied.",
+      "author": "Haruki Murakami",
+      "authorInfo": "Marathonien et romancier",
+      "category": "limits",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-19",
+      "quote": "Si j’abandonnais, personne ne croirait les femmes capables de courir 26 miles.",
+      "author": "Kathrine Switzer",
+      "authorInfo": "Pionnière du marathon féminin à Boston",
+      "category": "courage",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-20",
+      "quote": "Je cours pour montrer à mon peuple que nous sommes forts et beaux.",
+      "author": "Cathy Freeman",
+      "authorInfo": "Championne olympique du 400 m",
+      "category": "courage",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-21",
+      "quote": "C’est difficile de courir seul.",
+      "author": "Kibiwott Kandie",
+      "authorInfo": "Ancien recordman du monde du semi-marathon",
+      "category": "courage",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/peres-jepchirchir-world-half-marathon-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-22",
+      "quote": "J’ai décidé de garder mon objectif en tête, de courir avec plus d’audace et de voir jusqu’où je pouvais aller.",
+      "author": "Brigid Kosgei",
+      "authorInfo": "Ancienne recordwoman du monde du marathon",
+      "category": "courage",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/eliud-kipchoge-athlete-of-year-2019"
+      }
+    },
+    {
+      "id": "runner-word-202612-23",
+      "quote": "J’avais toujours rêvé de participer aux Jeux olympiques.",
+      "author": "Peres Jepchirchir",
+      "authorInfo": "Championne olympique du marathon à Tokyo",
+      "category": "courage",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/peres-jepchirchir"
+      }
+    },
+    {
+      "id": "runner-word-202612-24",
+      "quote": "J’étais gonflé à bloc pour courir la course de ma vie.",
+      "author": "Eric Liddell",
+      "authorInfo": "Champion olympique du 400 m en 1924",
+      "category": "courage",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/heritage/news/centenary-eric-liddell-400m-paris-1924-olympic-games"
+      }
+    },
+    {
+      "id": "runner-word-202612-25",
+      "quote": "Je ne peux pas imaginer une vie sans courir.",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "Champion olympique du marathon",
+      "category": "passion",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-26",
+      "quote": "C’était juste pour le plaisir.",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "passion",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerrouj-just-for-the-love-of-the-sport"
+      }
+    },
+    {
+      "id": "runner-word-202612-27",
+      "quote": "Courir ce mile est toujours un moment très spécial pour moi.",
+      "author": "Jemma Reekie",
+      "authorInfo": "Demi-fondeuse britannique",
+      "category": "passion",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/jepchirchir-tola-great-north-run-half-marathon-2023"
+      }
+    },
+    {
+      "id": "runner-word-202612-28",
+      "quote": "J’aime finir en force.",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "Champion olympique de demi-fond et de fond",
+      "category": "passion",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/hauts-france-lievin-ingebrigtsen-world-indoor-1500m-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-29",
+      "quote": "Je n’aurais jamais imaginé vivre ce chapitre de ma vie.",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "Ultramarathonienne",
+      "category": "passion",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.likethewindmagazine.com",
+        "url": "https://www.likethewindmagazine.com/stories/do-you-think-thats-wise-ultra-runner-courtney-dauwalter-intervi/"
+      }
+    },
+    {
+      "id": "runner-word-202612-30",
+      "quote": "Je cours depuis 1999, depuis près de 25 ans.",
+      "author": "Kenenisa Bekele",
+      "authorInfo": "Triple champion olympique",
+      "category": "passion",
+      "language": "fr",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/preview/london-marathon-2024-assefa-kosgei-chepngetich-tola-bekele"
+      }
+    }
+  ]
+}
