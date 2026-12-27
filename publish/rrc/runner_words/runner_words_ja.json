@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "runner_words_ja",
+  "language": "ja",
+  "updatedAt": "2026-12-26",
+  "items": [
+    {
+      "id": "runner-word-202612-01",
+      "quote": "私にとって、走ることは生きることだ。",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "五輪マラソン金メダリスト",
+      "category": "philosophy",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-02",
+      "quote": "走りたいなら1マイル走ればいい。違う人生を味わいたいなら、マラソンを走ろう。",
+      "author": "Emil Zátopek",
+      "authorInfo": "五輪金メダル4個獲得",
+      "category": "philosophy",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "bupgrs.univ-saida.dz",
+        "url": "https://bupgrs.univ-saida.dz/doc_num.php?explnum_id=988#page=2"
+      }
+    },
+    {
+      "id": "runner-word-202612-03",
+      "quote": "走ると頭がすっきりする。",
+      "author": "Paula Radcliffe",
+      "authorInfo": "女子マラソン元世界記録保持者",
+      "category": "philosophy",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.theguardian.com",
+        "url": "https://www.theguardian.com/sport/2005/nov/06/athletics.features"
+      }
+    },
+    {
+      "id": "runner-word-202612-04",
+      "quote": "僕は走るために生まれた。それは人生で最高の贈り物だ。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "philosophy",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-championships/world-athletics-championships-budapest-2023-7138987/news/news/jakob-ingebrigtsen-wants-to-carve-his-own-legacy-in-budapest"
+      }
+    },
+    {
+      "id": "runner-word-202612-05",
+      "quote": "文章を書くことについて知っていることの大半は、毎日走ることで学んだ。",
+      "author": "Haruki Murakami",
+      "authorInfo": "マラソンランナー・小説家",
+      "category": "philosophy",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-06",
+      "quote": "私たちにこんなことができるなんて、本当にすごいと思う。",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "ウルトラマラソンランナー",
+      "category": "philosophy",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.irunfar.com",
+        "url": "https://www.irunfar.com/courtney-dauwalter-2018-western-states-100-champion-interview"
+      }
+    },
+    {
+      "id": "runner-word-202612-07",
+      "quote": "何度でも、走りに出よう。",
+      "author": "Des Linden",
+      "authorInfo": "ボストンマラソン優勝者",
+      "category": "discipline",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "attributed",
+      "source": {
+        "title": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=KgLcD7pLrvY"
+      }
+    },
+    {
+      "id": "runner-word-202612-08",
+      "quote": "この10年間、ずっと努力を重ねてきた。",
+      "author": "Meb Keflezighi",
+      "authorInfo": "ボストンマラソン優勝者",
+      "category": "discipline",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/keflezighi-a-wiser-more-confident-runner"
+      }
+    },
+    {
+      "id": "runner-word-202612-09",
+      "quote": "まだ始まったばかりという気がする。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "discipline",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/tokyo-olympic-games-men-1500m-report"
+      }
+    },
+    {
+      "id": "runner-word-202612-10",
+      "quote": "焦らず、自分のレースをすることを学んだ。",
+      "author": "Sifan Hassan",
+      "authorInfo": "パリ五輪マラソン金メダリスト",
+      "category": "discipline",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/competitions/world-athletics-label-road-races/news/kelvin-kiptum-sifan-hassan-london-marathon"
+      }
+    },
+    {
+      "id": "runner-word-202612-11",
+      "quote": "必要なのは練習のしすぎではなく、正しい練習だ。",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "discipline",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/hicham-el-guerrouj-achieving-greatness"
+      }
+    },
+    {
+      "id": "runner-word-202612-12",
+      "quote": "できる限り長く、毎年一度はマラソンを完走したい。",
+      "author": "Haruki Murakami",
+      "authorInfo": "マラソンランナー・小説家",
+      "category": "discipline",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.runnersworld.com",
+        "url": "https://www.runnersworld.com/runners-stories/a20845602/im-a-runner-haruki-murakami/"
+      }
+    },
+    {
+      "id": "runner-word-202612-13",
+      "quote": "自分のレースがしたかったから、自然に感じるままに走った。",
+      "author": "Joan Benoit Samuelson",
+      "authorInfo": "五輪女子マラソン初代金メダリスト",
+      "category": "limits",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/heritage/news/joan-benoit-olympic-marathon-1984-los-angeles"
+      }
+    },
+    {
+      "id": "runner-word-202612-14",
+      "quote": "14歳の頃、陸上選手になるのが夢だった。努力を重ね、苦労もしたが、すべてに価値があった。",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "limits",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerroujs-brussels-memories-gevaert-strong"
+      }
+    },
+    {
+      "id": "runner-word-202612-15",
+      "quote": "私にとってまったく新しい挑戦だ。",
+      "author": "Haile Gebrselassie",
+      "authorInfo": "五輪10000m金メダル2回獲得",
+      "category": "limits",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/gebrselassie-confirms-marathon-debut-in-londo"
+      }
+    },
+    {
+      "id": "runner-word-202612-16",
+      "quote": "一番の目標は史上最高のランナーになることだ。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "limits",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/competitions/world-athletics-indoor-championships/world-athletics-indoor-championships-7180312/news/feature/jakob-ingebrigtsen-eternal-quest"
+      }
+    },
+    {
+      "id": "runner-word-202612-17",
+      "quote": "ここに戻ってきて、速く走りたい。",
+      "author": "Kelvin Kiptum",
+      "authorInfo": "マラソン界の伝説",
+      "category": "limits",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/kelvin-kiptum-target-marathon-record-rotterdam-2024"
+      }
+    },
+    {
+      "id": "runner-word-202612-18",
+      "quote": "自分の限界の中で力を出し切る。それが走ることの本質だ。",
+      "author": "Haruki Murakami",
+      "authorInfo": "マラソンランナー・小説家",
+      "category": "limits",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "What I Talk About When I Talk About Running (2008)",
+        "url": "https://en.wikipedia.org/wiki/What_I_Talk_About_When_I_Talk_About_Running"
+      }
+    },
+    {
+      "id": "runner-word-202612-19",
+      "quote": "ここで諦めたら、女性が26マイルを走れるなんて誰も信じてくれない。",
+      "author": "Kathrine Switzer",
+      "authorInfo": "ボストンマラソン女子参加の先駆者",
+      "category": "courage",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-20",
+      "quote": "私たちは強く美しい。それを同胞に証明するために走る。",
+      "author": "Cathy Freeman",
+      "authorInfo": "五輪400m金メダリスト",
+      "category": "courage",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/beyond-the-finish-line-women-who-changed-athletics"
+      }
+    },
+    {
+      "id": "runner-word-202612-21",
+      "quote": "一人で走るのは難しい。",
+      "author": "Kibiwott Kandie",
+      "authorInfo": "ハーフマラソン元世界記録保持者",
+      "category": "courage",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.worldathletics.org",
+        "url": "https://www.worldathletics.org/en/news/peres-jepchirchir-world-half-marathon-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-22",
+      "quote": "自分の目標を貫き、もっと積極的に走って、どこまでできるか試そうと決めた。",
+      "author": "Brigid Kosgei",
+      "authorInfo": "女子マラソン元世界記録保持者",
+      "category": "courage",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/feature/eliud-kipchoge-athlete-of-year-2019"
+      }
+    },
+    {
+      "id": "runner-word-202612-23",
+      "quote": "ずっとオリンピック出場を夢見ていた。",
+      "author": "Peres Jepchirchir",
+      "authorInfo": "東京五輪マラソン金メダリスト",
+      "category": "courage",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/spikes/news/peres-jepchirchir"
+      }
+    },
+    {
+      "id": "runner-word-202612-24",
+      "quote": "人生最高のレースに向けて、気力がみなぎっていた。",
+      "author": "Eric Liddell",
+      "authorInfo": "1924年五輪400m金メダリスト",
+      "category": "courage",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/heritage/news/centenary-eric-liddell-400m-paris-1924-olympic-games"
+      }
+    },
+    {
+      "id": "runner-word-202612-25",
+      "quote": "走らない人生なんて想像できない。",
+      "author": "Eliud Kipchoge",
+      "authorInfo": "五輪マラソン金メダリスト",
+      "category": "passion",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/series/eliud-kipchoge-running"
+      }
+    },
+    {
+      "id": "runner-word-202612-26",
+      "quote": "ただ楽しむためだった。",
+      "author": "Hicham El Guerrouj",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "passion",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/news/el-guerrouj-just-for-the-love-of-the-sport"
+      }
+    },
+    {
+      "id": "runner-word-202612-27",
+      "quote": "この1マイルを走ることは、私にとっていつも特別だ。",
+      "author": "Jemma Reekie",
+      "authorInfo": "英国の中距離ランナー",
+      "category": "passion",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/jepchirchir-tola-great-north-run-half-marathon-2023"
+      }
+    },
+    {
+      "id": "runner-word-202612-28",
+      "quote": "力強くフィニッシュするのが好きだ。",
+      "author": "Jakob Ingebrigtsen",
+      "authorInfo": "五輪中長距離金メダリスト",
+      "category": "passion",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/report/hauts-france-lievin-ingebrigtsen-world-indoor-1500m-record"
+      }
+    },
+    {
+      "id": "runner-word-202612-29",
+      "quote": "人生にこんな一章があるとは思いもしなかった。",
+      "author": "Courtney Dauwalter",
+      "authorInfo": "ウルトラマラソンランナー",
+      "category": "passion",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "www.likethewindmagazine.com",
+        "url": "https://www.likethewindmagazine.com/stories/do-you-think-thats-wise-ultra-runner-courtney-dauwalter-intervi/"
+      }
+    },
+    {
+      "id": "runner-word-202612-30",
+      "quote": "1999年から、もう25年近く走り続けている。",
+      "author": "Kenenisa Bekele",
+      "authorInfo": "五輪金メダル3個獲得",
+      "category": "passion",
+      "language": "ja",
+      "isPremium": false,
+      "attributionConfidence": "sourced",
+      "source": {
+        "title": "worldathletics.org",
+        "url": "https://worldathletics.org/news/preview/london-marathon-2024-assefa-kosgei-chepngetich-tola-bekele"
+      }
+    }
+  ]
+}
