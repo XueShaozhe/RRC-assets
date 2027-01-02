@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "datasetId": "rrc-marathon-major-records-v3",
+  "updatedAt": "2026-08-21",
+  "items": [
+    {
+      "id": "tokyo-male",
+      "raceId": "tokyo-marathon",
+      "raceName": "Tokyo Marathon",
+      "gender": "male",
+      "recordTime": "02:02:16",
+      "recordHolderName": "Benson Kipruto",
+      "recordDate": "2024",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Benson Kipruto",
+        "zh-Hans": "本森·基普鲁托",
+        "ja": "ベンソン・キプルト",
+        "ko": "벤슨 키프루토",
+        "es": "Benson Kipruto",
+        "de": "Benson Kipruto",
+        "fr": "Benson Kipruto",
+        "pt-BR": "Benson Kipruto",
+        "zh-Hant": "本森·基普魯托"
+      }
+    },
+    {
+      "id": "tokyo-female",
+      "raceId": "tokyo-marathon",
+      "raceName": "Tokyo Marathon",
+      "gender": "female",
+      "recordTime": "02:14:29",
+      "recordHolderName": "Brigid Kosgei",
+      "recordDate": "2026",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Brigid Kosgei",
+        "zh-Hans": "布里吉德·科斯盖",
+        "ja": "ブリジット・コスゲイ",
+        "ko": "브리짓 코스게이",
+        "es": "Brigid Kosgei",
+        "de": "Brigid Kosgei",
+        "fr": "Brigid Kosgei",
+        "pt-BR": "Brigid Kosgei",
+        "zh-Hant": "布里吉德·科斯蓋"
+      }
+    },
+    {
+      "id": "boston-male",
+      "raceId": "boston-marathon",
+      "raceName": "Boston Marathon",
+      "gender": "male",
+      "recordTime": "02:01:52",
+      "recordHolderName": "John Korir",
+      "recordDate": "2026",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "John Korir",
+        "zh-Hans": "约翰·科里尔",
+        "ja": "ジョン・コリル",
+        "ko": "존 코리르",
+        "es": "John Korir",
+        "de": "John Korir",
+        "fr": "John Korir",
+        "pt-BR": "John Korir",
+        "zh-Hant": "約翰·科里爾"
+      }
+    },
+    {
+      "id": "boston-female",
+      "raceId": "boston-marathon",
+      "raceName": "Boston Marathon",
+      "gender": "female",
+      "recordTime": "02:17:22",
+      "recordHolderName": "Sharon Lokedi",
+      "recordDate": "2025",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Sharon Lokedi",
+        "zh-Hans": "莎伦·洛凯迪",
+        "ja": "シャロン・ロケディ",
+        "ko": "샤론 로케디",
+        "es": "Sharon Lokedi",
+        "de": "Sharon Lokedi",
+        "fr": "Sharon Lokedi",
+        "pt-BR": "Sharon Lokedi",
+        "zh-Hant": "莎倫·洛凱迪"
+      }
+    },
+    {
+      "id": "london-male",
+      "raceId": "london-marathon",
+      "raceName": "London Marathon",
+      "gender": "male",
+      "recordTime": "01:59:30",
+      "recordHolderName": "Sabastian Sawe",
+      "recordDate": "2026",
+      "badge": "WR",
+      "recordHolderNames": {
+        "en": "Sabastian Sawe",
+        "zh-Hans": "萨巴斯蒂安·萨韦",
+        "ja": "サバスティアン・サウェ",
+        "ko": "사바스티안 사웨",
+        "es": "Sabastian Sawe",
+        "de": "Sabastian Sawe",
+        "fr": "Sabastian Sawe",
+        "pt-BR": "Sabastian Sawe",
+        "zh-Hant": "薩巴斯蒂安·薩韋"
+      }
+    },
+    {
+      "id": "london-female",
+      "raceId": "london-marathon",
+      "raceName": "London Marathon",
+      "gender": "female",
+      "recordTime": "02:15:25",
+      "recordHolderName": "Paula Radcliffe",
+      "recordDate": "2003",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Paula Radcliffe",
+        "zh-Hans": "葆拉·拉德克利夫",
+        "ja": "ポーラ・ラドクリフ",
+        "ko": "폴라 래드클리프",
+        "es": "Paula Radcliffe",
+        "de": "Paula Radcliffe",
+        "fr": "Paula Radcliffe",
+        "pt-BR": "Paula Radcliffe",
+        "zh-Hant": "葆拉·拉德克利夫"
+      }
+    },
+    {
+      "id": "berlin-male",
+      "raceId": "berlin-marathon",
+      "raceName": "Berlin Marathon",
+      "gender": "male",
+      "recordTime": "02:01:09",
+      "recordHolderName": "Eliud Kipchoge",
+      "recordDate": "2022",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Eliud Kipchoge",
+        "zh-Hans": "埃鲁德·基普乔格",
+        "ja": "エリウド・キプチョゲ",
+        "ko": "엘리우드 킵초게",
+        "es": "Eliud Kipchoge",
+        "de": "Eliud Kipchoge",
+        "fr": "Eliud Kipchoge",
+        "pt-BR": "Eliud Kipchoge",
+        "zh-Hant": "埃魯德·基普喬格"
+      }
+    },
+    {
+      "id": "berlin-female",
+      "raceId": "berlin-marathon",
+      "raceName": "Berlin Marathon",
+      "gender": "female",
+      "recordTime": "02:11:53",
+      "recordHolderName": "Tigist Assefa",
+      "recordDate": "2023",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Tigist Assefa",
+        "zh-Hans": "蒂吉斯特·阿塞法",
+        "ja": "ティギスト・アセファ",
+        "ko": "티지스트 아세파",
+        "es": "Tigist Assefa",
+        "de": "Tigist Assefa",
+        "fr": "Tigist Assefa",
+        "pt-BR": "Tigist Assefa",
+        "zh-Hant": "蒂吉斯特·阿塞法"
+      }
+    },
+    {
+      "id": "chicago-male",
+      "raceId": "chicago-marathon",
+      "raceName": "Chicago Marathon",
+      "gender": "male",
+      "recordTime": "02:00:35",
+      "recordHolderName": "Kelvin Kiptum",
+      "recordDate": "2023",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Kelvin Kiptum",
+        "zh-Hans": "凯尔文·基普图姆",
+        "ja": "ケルビン・キプタム",
+        "ko": "켈빈 킵툼",
+        "es": "Kelvin Kiptum",
+        "de": "Kelvin Kiptum",
+        "fr": "Kelvin Kiptum",
+        "pt-BR": "Kelvin Kiptum",
+        "zh-Hant": "凱爾文·基普圖姆"
+      }
+    },
+    {
+      "id": "chicago-female",
+      "raceId": "chicago-marathon",
+      "raceName": "Chicago Marathon",
+      "gender": "female",
+      "recordTime": "02:09:56",
+      "recordHolderName": "Ruth Chepngetich",
+      "recordDate": "2024",
+      "badge": "WR",
+      "recordHolderNames": {
+        "en": "Ruth Chepngetich",
+        "zh-Hans": "露丝·切普恩盖蒂奇",
+        "ja": "ルース・チェプンゲティチ",
+        "ko": "루스 체픈게티치",
+        "es": "Ruth Chepngetich",
+        "de": "Ruth Chepngetich",
+        "fr": "Ruth Chepngetich",
+        "pt-BR": "Ruth Chepngetich",
+        "zh-Hant": "露絲·切普恩蓋蒂奇"
+      }
+    },
+    {
+      "id": "nyc-male",
+      "raceId": "new-york-city-marathon",
+      "raceName": "New York City Marathon",
+      "gender": "male",
+      "recordTime": "02:04:58",
+      "recordHolderName": "Tamirat Tola",
+      "recordDate": "2023",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Tamirat Tola",
+        "zh-Hans": "塔米拉特·托拉",
+        "ja": "タミラト・トラ",
+        "ko": "타미라트 톨라",
+        "es": "Tamirat Tola",
+        "de": "Tamirat Tola",
+        "fr": "Tamirat Tola",
+        "pt-BR": "Tamirat Tola",
+        "zh-Hant": "塔米拉特·托拉"
+      }
+    },
+    {
+      "id": "nyc-female",
+      "raceId": "new-york-city-marathon",
+      "raceName": "New York City Marathon",
+      "gender": "female",
+      "recordTime": "02:22:31",
+      "recordHolderName": "Margaret Okayo",
+      "recordDate": "2003",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Margaret Okayo",
+        "zh-Hans": "玛格丽特·奥卡约",
+        "ja": "マーガレット・オカヨ",
+        "ko": "마거릿 오카요",
+        "es": "Margaret Okayo",
+        "de": "Margaret Okayo",
+        "fr": "Margaret Okayo",
+        "pt-BR": "Margaret Okayo",
+        "zh-Hant": "瑪格麗特·奧卡約"
+      }
+    },
+    {
+      "id": "sydney-male",
+      "raceId": "sydney-marathon",
+      "raceName": "Sydney Marathon",
+      "gender": "male",
+      "recordTime": "02:06:06",
+      "recordHolderName": "Hailemaryam Kiros",
+      "recordDate": "2025",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Hailemaryam Kiros",
+        "zh-Hans": "海勒马里亚姆·基罗斯",
+        "ja": "ハイレマリアム・キロス",
+        "ko": "하일레마리암 키로스",
+        "es": "Hailemaryam Kiros",
+        "de": "Hailemaryam Kiros",
+        "fr": "Hailemaryam Kiros",
+        "pt-BR": "Hailemaryam Kiros",
+        "zh-Hant": "海勒馬里亞姆·基羅斯"
+      }
+    },
+    {
+      "id": "sydney-female",
+      "raceId": "sydney-marathon",
+      "raceName": "Sydney Marathon",
+      "gender": "female",
+      "recordTime": "02:18:22",
+      "recordHolderName": "Sifan Hassan",
+      "recordDate": "2025",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Sifan Hassan",
+        "zh-Hans": "西凡·哈桑",
+        "ja": "シファン・ハッサン",
+        "ko": "시판 하산",
+        "es": "Sifan Hassan",
+        "de": "Sifan Hassan",
+        "fr": "Sifan Hassan",
+        "pt-BR": "Sifan Hassan",
+        "zh-Hant": "西凡·哈桑"
+      }
+    },
+    {
+      "id": "cape-town-male",
+      "raceId": "wa-7237458",
+      "raceName": "Cape Town Marathon",
+      "gender": "male",
+      "recordTime": "02:04:55",
+      "recordHolderName": "Mohamed Esa",
+      "recordDate": "2026",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Mohamed Esa",
+        "zh-Hans": "穆罕默德·埃萨",
+        "ja": "モハメド・エサ",
+        "ko": "모하메드 에사",
+        "es": "Mohamed Esa",
+        "de": "Mohamed Esa",
+        "fr": "Mohamed Esa",
+        "pt-BR": "Mohamed Esa",
+        "zh-Hant": "穆罕默德·埃薩"
+      }
+    },
+    {
+      "id": "cape-town-female",
+      "raceId": "wa-7237458",
+      "raceName": "Cape Town Marathon",
+      "gender": "female",
+      "recordTime": "02:22:22",
+      "recordHolderName": "Glenrose Xaba",
+      "recordDate": "2024",
+      "badge": "CR",
+      "recordHolderNames": {
+        "en": "Glenrose Xaba",
+        "zh-Hans": "格伦罗斯·萨巴",
+        "ja": "グレンローズ・シャバ",
+        "ko": "글렌로즈 자바",
+        "es": "Glenrose Xaba",
+        "de": "Glenrose Xaba",
+        "fr": "Glenrose Xaba",
+        "pt-BR": "Glenrose Xaba",
+        "zh-Hant": "格倫羅斯·薩巴"
+      }
+    }
+  ]
+}
